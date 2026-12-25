@@ -1,1 +1,58 @@
-<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prilliante Rezepte</title><style>body{margin:0;background:#090806;color:#f5eedc;font:16px system-ui}header,main{max-width:1100px;margin:auto;padding:25px}h1{color:#d7a526}a{color:#eac766}input,select{background:#1e1a10;color:white;border:1px solid #9a792d;border-radius:8px;padding:12px;margin:5px}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}.card{border:1px solid #655124;border-radius:12px;overflow:hidden;cursor:pointer;background:#17130b}.card img,.placeholder{width:100%;height:160px;object-fit:cover}.placeholder{display:grid;place-items:center;font-size:60px;background:#292315}.card h3,.card p{padding:0 15px}dialog{max-width:750px;width:90%;max-height:85vh;overflow:auto;background:#15120c;color:#f5eedc;border:1px solid #b28a30;border-radius:12px}dialog img{max-width:100%;max-height:300px;object-fit:contain}button{padding:10px;cursor:pointer}li{margin:5px 0}#count{color:#c3b694}.review-note{color:#f0cf83;line-height:1.5}</style></head><body><header><a href="/">← Prilliant</a><h1>Prilliante Rezepte</h1><p>Unsere Eigenkreationen und persönlichen Rezepte.</p><input id="q" placeholder="Rezepte durchsuchen …" aria-label="Rezepte durchsuchen"><select id="filter"><option value="">Alle Sammlungen</option><option>Eigenkreation</option><option>Meine Rezepte</option></select><p id="count"></p></header><main><div id="grid"></div></main><dialog id="detail"><button id="close">Schließen ✕</button><div id="body"></div></dialog><script>let recipes=[];const grid=document.querySelector('#grid');const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function render(){let q=document.querySelector('#q').value.toLocaleLowerCase('de'),f=document.querySelector('#filter').value;let a=recipes.filter(r=>(!f||r.collections.includes(f))&&[r.title,...r.ingredients,...r.categories].join(' ').toLocaleLowerCase('de').includes(q));document.querySelector('#count').textContent=a.length+' Rezepte';grid.innerHTML=a.map(r=>`<article class="card" data-id="${recipes.indexOf(r)}">${r.image?`<img loading="lazy" src="${esc(r.image)}" alt="">`:'<div class="placeholder">🍽️</div>'}<h3>${esc(r.title)}</h3><p>${esc(r.collections.join(' · '))}</p>${r.review_note?'<p class="review-note">Angaben noch offen</p>':''}</article>`).join('')}grid.addEventListener('click',e=>{let card=e.target.closest('[data-id]');if(!card)return;let r=recipes[+card.dataset.id];document.querySelector('#body').innerHTML=`<h2>${esc(r.title)}</h2>${r.review_note?`<p class="review-note">${esc(r.review_note)}</p>`:''}${r.image?`<img src="${esc(r.image)}" alt="">`:''}<p>${esc(r.collections.join(' · '))} ${esc(r.course)} ${r.yield_?' · Portionen: '+esc(r.yield_):''}</p><h3>Zutaten</h3>${r.ingredients.length?`<ul>${r.ingredients.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'<p>Die Zutatenliste fehlt noch.</p>'}<h3>Zubereitung</h3>${r.directions.length?r.directions.map(x=>`<p>${esc(x)}</p>`).join(''):'<p>Die Zubereitung fehlt noch.</p>'}${r.notes?`<h3>Notizen</h3>${r.notes.split(/\n\s*\n/).map(x=>`<p>${esc(x)}</p>`).join('')}`:''}`;document.querySelector('#detail').showModal()});document.querySelector('#close').onclick=()=>document.querySelector('#detail').close();document.querySelector('#q').oninput=render;document.querySelector('#filter').onchange=render;fetch('recipes.json?v=redaktion-20261109').then(r=>r.json()).then(x=>{recipes=x;render()});</script></body></html>
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prilliante Rezepte</title><style>body{margin:0;background:#090806;color:#f5eedc;font:16px system-ui}header,main{max-width:1100px;margin:auto;padding:25px}h1{color:#d7a526}a{color:#eac766}input,select{background:#1e1a10;color:white;border:1px solid #9a792d;border-radius:8px;padding:12px;margin:5px}.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:end}.filters label{display:flex;flex-direction:column;gap:4px;flex:1 1 175px;min-width:0;color:#c3b694;font-size:.85rem}.filters label.search{flex:2 1 235px}.filters input,.filters select{margin:0;box-sizing:border-box;width:100%;font-size:16px}.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:16px}.recipe-group{margin-bottom:34px}.recipe-group h2{color:#eac766;margin:0 0 15px;padding-bottom:8px;border-bottom:1px solid #655124;font-size:1.35rem}.group-count{font-size:.85rem;color:#c3b694;font-weight:400}.empty{color:#c3b694}.card:focus-visible{outline:2px solid #eac766;outline-offset:3px}@media(max-width:480px){header,main{padding:18px}.filters label{flex:1 1 100%}.recipe-group h2{font-size:1.2rem}}.card{border:1px solid #655124;border-radius:12px;overflow:hidden;cursor:pointer;background:#17130b}.card img,.placeholder{width:100%;height:160px;object-fit:cover}.placeholder{display:grid;place-items:center;font-size:60px;background:#292315}.card h3,.card p{padding:0 15px}dialog{max-width:750px;width:90%;max-height:85vh;overflow:auto;background:#15120c;color:#f5eedc;border:1px solid #b28a30;border-radius:12px}dialog img{max-width:100%;max-height:300px;object-fit:contain}button{padding:10px;cursor:pointer}li{margin:5px 0}#count{color:#c3b694}.review-note{color:#f0cf83;line-height:1.5}</style></head><body><header><a href="/">← Prilliant</a><h1>Prilliante Rezepte</h1><p>Unsere Eigenkreationen und persönlichen Rezepte.</p><div class="filters"><label class="search">Suche<input id="q" type="search" placeholder="Rezepte durchsuchen …" aria-label="Rezepte durchsuchen"></label><label>Sammlung<select id="filter"><option value="">Alle Sammlungen</option><option>Eigenkreation</option><option>Meine Rezepte</option></select></label><label>Kategorie<select id="category"><option value="">Alle Kategorien</option></select></label><label>Sortierung<select id="sort"><option value="grouped">Nach Kategorien</option><option value="az">Alphabetisch A–Z</option></select></label></div><p id="count" aria-live="polite"></p></header><main><div id="grid"></div></main><dialog id="detail"><button id="close">Schließen ✕</button><div id="body"></div></dialog><script>
+let recipes=[];
+const grid=document.querySelector('#grid');
+const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const groups=["Vorspeisen & Häppchen","Suppen","Hauptgerichte","Salate & Beilagen","Saucen, Dips & Aufstriche","Frühstück, Jause & Snacks","Desserts & Süßes","Eingelegtes & Vorrat","Getränke","Hausmittel","Weitere Rezepte"];
+const overrides={
+  "Asiatische Marinade für Tatar": 4,
+  "Dillsauce (Sacher)": 4,
+  "Gefüllte Eier": 0,
+  "Gurkensauce": 4,
+  "Koreanischer Gurken-Apfelsalat": 3,
+  "Libanesische Knoblauch Sauce (Toum) Aioli": 4,
+  "Majo": 4,
+  "Original französische Zwiebelsuppe": 1,
+  "Senfgurken": 7,
+  "Senfgurken Variante": 7,
+  "Senfkaviar - köstlich-einfach-selber machen": 4,
+  "Senfkaviar von Helmut": 4,
+  "Shrimpscocktail": 0,
+  "Speck-Zwiebelmarmelade": 4
+};
+const courseGroups={"Amuse Gueule":0,"Vorspeise":0,"Suppe":1,"Hauptgericht":2,"Salat":3,"Beilage":3,"Sauce":4,"Soße":4,"Dip":4,"Aufstrich":4,"Marinade":4,"Frühstück":5,"Brunch":5,"Jause":5,"Snack":5,"Dessert":6,"Eingelegtes":7,"Getränk":8,"Hausmittel":9};
+const groupOf=r=>{
+  if(Object.hasOwn(overrides,r.title))return overrides[r.title];
+  if(r.categories.includes('Suppe'))return 1;
+  if(r.categories.some(c=>['Eingelegtes','Saures'].includes(c))&&r.course==='Beilage')return 7;
+  if(r.categories.some(c=>['Marinaden','Soße','Sauce','Aufstrich','Topping'].includes(c))&&['Brunch','Beilage','Dip'].includes(r.course))return 4;
+  return Object.hasOwn(courseGroups,r.course)?courseGroups[r.course]:10;
+};
+const category=document.querySelector('#category');
+const sort=document.querySelector('#sort');
+const de=new Intl.Collator('de-AT',{sensitivity:'base',numeric:true});
+const card=r=>`<article class="card" data-id="${recipes.indexOf(r)}" tabindex="0" role="button" aria-label="${esc(r.title)} öffnen">${r.image?`<img loading="lazy" src="${esc(r.image)}" alt="">`:'<div class="placeholder">🍽️</div>'}<h3>${esc(r.title)}</h3><p>${esc(r.collections.join(' · '))}</p>${r.review_note?'<p class="review-note">Angaben noch offen</p>':''}</article>`;
+function render(){
+  const q=document.querySelector('#q').value.trim().toLocaleLowerCase('de');
+  const f=document.querySelector('#filter').value;
+  const g=category.value;
+  const a=recipes.filter(r=>(!f||r.collections.includes(f))&&(g===''||String(groupOf(r))===g)&&[r.title,...r.ingredients,...r.categories,groups[groupOf(r)]].join(' ').toLocaleLowerCase('de').includes(q)).sort((a,b)=>de.compare(a.title,b.title));
+  document.querySelector('#count').textContent=a.length+(a.length===1?' Rezept':' Rezepte');
+  if(!a.length){grid.innerHTML='<p class="empty">Keine passenden Rezepte gefunden.</p>';return;}
+  if(sort.value==='az'){grid.innerHTML='<div class="cards">'+a.map(card).join('')+'</div>';return;}
+  grid.innerHTML=groups.map((label,i)=>{
+    const entries=a.filter(r=>groupOf(r)===i);
+    return entries.length?`<section class="recipe-group"><h2>${esc(label)} <span class="group-count">(${entries.length})</span></h2><div class="cards">${entries.map(card).join('')}</div></section>`:'';
+  }).join('');
+}
+grid.addEventListener('click',e=>{let card=e.target.closest('[data-id]');if(!card)return;let r=recipes[+card.dataset.id];document.querySelector('#body').innerHTML=`<h2>${esc(r.title)}</h2>${r.review_note?`<p class="review-note">${esc(r.review_note)}</p>`:''}${r.image?`<img src="${esc(r.image)}" alt="">`:''}<p>${esc(r.collections.join(' · '))} ${esc(r.course)} ${r.yield_?' · Portionen: '+esc(r.yield_):''}</p><h3>Zutaten</h3>${r.ingredients.length?`<ul>${r.ingredients.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'<p>Die Zutatenliste fehlt noch.</p>'}<h3>Zubereitung</h3>${r.directions.length?r.directions.map(x=>`<p>${esc(x)}</p>`).join(''):'<p>Die Zubereitung fehlt noch.</p>'}${r.notes?`<h3>Notizen</h3>${r.notes.split(/\n\s*\n/).map(x=>`<p>${esc(x)}</p>`).join('')}`:''}`;document.querySelector('#detail').showModal()});document.querySelector('#close').onclick=()=>document.querySelector('#detail').close();
+grid.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-id]')){e.preventDefault();e.target.click()}});
+document.querySelector('#q').oninput=render;
+document.querySelector('#filter').onchange=render;
+category.onchange=render;
+sort.onchange=render;
+fetch('recipes.json?v=redaktion-20261109').then(r=>{if(!r.ok)throw new Error('Rezepte konnten nicht geladen werden');return r.json()}).then(x=>{
+  recipes=x;
+  category.innerHTML='<option value="">Alle Kategorien</option>'+groups.map((label,i)=>recipes.some(r=>groupOf(r)===i)?`<option value="${i}">${esc(label)}</option>`:'').join('');
+  render();
+}).catch(()=>{document.querySelector('#count').textContent='Rezepte konnten nicht geladen werden. Bitte lade die Seite erneut.'});
+</script></body></html>
