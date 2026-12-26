@@ -16,7 +16,7 @@
     "review_note": "Zutaten und Zubereitung fehlen noch.",
     "id": "ackerschachtelhalm-sud",
     "group": "Hausmittel",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Asiatische Marinade für Tatar",
@@ -121,7 +121,7 @@
     "image": "images/beef-tartare-ala-helmut.jpg",
     "id": "beef-tartare-ala-helmut",
     "group": "Vorspeisen & Häppchen",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Beef Tartare ala Helmut  Halloween Version",
@@ -156,7 +156,7 @@
     "image": "images/7effdebb-f651-46e2-82f2-ae6663649373_0.jpg",
     "id": "beef-tartare-ala-helmut-halloween-version",
     "group": "Vorspeisen & Häppchen",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Beuscherl",
@@ -209,7 +209,7 @@
     "image": "images/beuscherl.jpg",
     "id": "beuscherl",
     "group": "Hauptgerichte",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Coleslaw",
@@ -250,7 +250,7 @@
     "image": "images/10043de4-23e8-445e-ade2-cfb4b02ff64a_0.jpg",
     "id": "coleslaw",
     "group": "Salate & Beilagen",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Coleslaw mit Rotkraut à la Chef Leo",
@@ -339,7 +339,7 @@
     "review_note": "Die Gelatinemenge ist noch zu klären: In der Zutatenliste stehen 10 Blatt, in der Zubereitung 5 Blatt.",
     "id": "cremeschnitten",
     "group": "Desserts & Süßes",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Dillsauce (Sacher)",
@@ -368,7 +368,7 @@
     "image": "images/5537c5b4-fcf7-45fd-8335-2b2a4bf03073_0.jpg",
     "id": "dillsauce-sacher",
     "group": "Saucen, Dips & Aufstriche",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Eieraufstrich",
@@ -404,7 +404,7 @@
     "image": "images/6c0826ac-0d96-44d6-ae40-0c4d02d5ec50_0.jpg",
     "id": "eieraufstrich",
     "group": "Saucen, Dips & Aufstriche",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Eierlikör",
@@ -434,7 +434,7 @@
     "image": "images/77cd5a73-54a8-46be-ac3f-0a6ad513badd_0.jpg",
     "id": "eierlikoer",
     "group": "Getränke",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Eierreis",
@@ -480,7 +480,7 @@
     "id": "eierreis",
     "group": "Salate & Beilagen",
     "image_kind": "ki-symbolfoto",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Eiskonfekt – Klassisch & Cremig",
@@ -517,7 +517,7 @@
     "image": "images/ef1c3be9-1eaa-4283-b589-b973f7287365_0.jpg",
     "id": "eiskonfekt-klassisch-cremig",
     "group": "Desserts & Süßes",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Fenchel - Orangen - Salat alla Siciliana",
@@ -550,7 +550,7 @@
     "image": "images/c3341be7-92ae-47f8-b212-0c5b79e89914_0.jpg",
     "id": "fenchel-orangen-salat-alla-siciliana",
     "group": "Salate & Beilagen",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Gebeizter Lachs (Graved Lachs) nach Plachutta",
@@ -581,7 +581,7 @@
     "image": "images/b054296b-6c27-4e63-972a-80abe3ba26c7_0.jpg",
     "id": "gebeizter-lachs-graved-lachs-nach-plachutta",
     "group": "Frühstück, Jause & Snacks",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Gefüllte Eier",
@@ -618,7 +618,7 @@
     "image": "images/028dd3d3-8523-4810-be20-054dbbc0c830_0.jpg",
     "id": "gefuellte-eier",
     "group": "Vorspeisen & Häppchen",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Geröstete Leber",
@@ -650,7 +650,7 @@
     "id": "geroestete-leber",
     "group": "Hauptgerichte",
     "image_kind": "ki-symbolfoto",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Geschichtetes Tomaten-Tartar mit Ziegenkäsecreme & fruchtig-säuerlichen Agar-Perlen",
@@ -699,7 +699,7 @@
     "id": "geschichtetes-tomaten-tartar-mit-ziegenkaesecreme-fruchtig-saeuerlichen-agar-perlen",
     "group": "Vorspeisen & Häppchen",
     "image_kind": "ki-symbolfoto",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Noch ausprobieren"
   },
   {
     "title": "Große herzhafte Waffel-Stanitzel",
@@ -738,7 +738,7 @@
     "id": "grosse-herzhafte-waffel-stanitzel",
     "group": "Vorspeisen & Häppchen",
     "image_kind": "ki-symbolfoto",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Noch ausprobieren"
   },
   {
     "title": "Gurkensauce",
@@ -770,7 +770,7 @@
     "id": "gurkensauce",
     "group": "Saucen, Dips & Aufstriche",
     "image_kind": "ki-symbolfoto",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Halloween-Grabsteine aus Parmesan – Knusprige Käsecracker",
@@ -804,7 +804,7 @@
     "id": "halloween-grabsteine-aus-parmesan-knusprige-kaesecracker",
     "group": "Salate & Beilagen",
     "image_kind": "ki-symbolfoto",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Helmuts Gulasch",
@@ -845,7 +845,7 @@
     "id": "helmuts-gulasch",
     "group": "Hauptgerichte",
     "image_kind": "ki-symbolfoto",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Karottenlachs",
@@ -874,7 +874,7 @@
     "id": "karottenlachs",
     "group": "Frühstück, Jause & Snacks",
     "image_kind": "ki-symbolfoto",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Kohlrabigemüse",
@@ -905,7 +905,7 @@
     "review_note": "Die Zubereitung ist noch unvollständig: Die Schritte für die Sauce fehlen.",
     "id": "kohlrabigemuese",
     "group": "Hauptgerichte",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Koreanischer Gurken-Apfelsalat",
@@ -941,7 +941,7 @@
     "image": "images/07b6e8f8-2f44-4839-84df-7ac281843985_0.jpg",
     "id": "koreanischer-gurken-apfelsalat",
     "group": "Salate & Beilagen",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Köttbullar",
@@ -985,7 +985,7 @@
     "image": "images/578a8350-3c08-45b1-a703-8aeb831f4dfc_0.jpg",
     "id": "koettbullar",
     "group": "Hauptgerichte",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Krautwickel nach Gerer",
@@ -1041,7 +1041,7 @@
     "image": "images/f8a05ef8-9531-471a-8a9a-af980dbbe54a_0.jpg",
     "id": "krautwickel-nach-gerer",
     "group": "Hauptgerichte",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Lachs mit Frischkäse Creme im Glas - Helmut Version",
@@ -1080,7 +1080,7 @@
     "image": "images/2081de81-2f2a-47bd-a06c-6557da037764_0.jpg",
     "id": "lachs-mit-frischkaese-creme-im-glas-helmut-version",
     "group": "Vorspeisen & Häppchen",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Noch ausprobieren"
   },
   {
     "title": "Lemon Posset (Zitronencreme)",
@@ -1121,7 +1121,7 @@
     "id": "lemon-posset-zitronencreme",
     "group": "Desserts & Süßes",
     "image_kind": "ki-symbolfoto",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Libanesische Knoblauch Sauce (Toum) Aioli",
@@ -1152,7 +1152,7 @@
     "image": "images/c34045a9-319e-4312-ac2d-e5c14fd29207_0.jpg",
     "id": "libanesische-knoblauch-sauce-toum-aioli",
     "group": "Saucen, Dips & Aufstriche",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Majo",
@@ -1181,7 +1181,7 @@
     "id": "majo",
     "group": "Saucen, Dips & Aufstriche",
     "image_kind": "ki-symbolfoto",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Muscheln Buzara",
@@ -1215,7 +1215,7 @@
     "image": "images/626394ac-7f18-44ba-9258-dd26e118a805_0.jpg",
     "id": "muscheln-buzara",
     "group": "Hauptgerichte",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Original französische Zwiebelsuppe",
@@ -1251,7 +1251,7 @@
     "image": "images/acb41474-4c80-4ea9-a2b1-aafc7039aeb6_0.jpg",
     "id": "original-franzoesische-zwiebelsuppe",
     "group": "Suppen",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Pastéis de Belém",
@@ -1288,7 +1288,7 @@
     "id": "pasteis-de-belem",
     "group": "Desserts & Süßes",
     "image_kind": "ki-symbolfoto",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Perfektes Popcorn - salzig",
@@ -1317,7 +1317,7 @@
     "image": "images/20fc2f58-9db2-42f6-b7a7-5b9c335332ba_0.jpg",
     "id": "perfektes-popcorn-salzig",
     "group": "Frühstück, Jause & Snacks",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Petersilkartoffel",
@@ -1345,7 +1345,7 @@
     "id": "petersilkartoffel",
     "group": "Salate & Beilagen",
     "image_kind": "ki-symbolfoto",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Pikante Brot-Stanitzel mit drei Füllungen",
@@ -1396,7 +1396,7 @@
     "id": "pikante-brot-stanitzel-mit-drei-fuellungen",
     "group": "Vorspeisen & Häppchen",
     "image_kind": "ki-symbolfoto",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Noch ausprobieren"
   },
   {
     "title": "Prilliantes Frozen Joghurt",
@@ -1432,7 +1432,7 @@
     "id": "prilliantes-frozen-joghurt",
     "group": "Desserts & Süßes",
     "image_kind": "ki-symbolfoto",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Prilliantes Reiswaffel-Tatar",
@@ -1496,7 +1496,7 @@
     "id": "prilliantes-reiswaffel-tatar",
     "group": "Vorspeisen & Häppchen",
     "image_kind": "ki-symbolfoto",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Noch ausprobieren"
   },
   {
     "title": "Rotweinlikör",
@@ -1528,7 +1528,7 @@
     "image": "images/813fdf6a-9fdf-45ec-896a-1c2486f70bef_0.jpg",
     "id": "rotweinlikoer",
     "group": "Getränke",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Saiblingsfilet",
@@ -1548,7 +1548,7 @@
     "id": "saiblingsfilet",
     "group": "Hauptgerichte",
     "image_kind": "ki-symbolfoto",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Schneewittchenschnitte",
@@ -1577,7 +1577,7 @@
     "review_note": "Die Zutatenliste fehlt noch.",
     "id": "schneewittchenschnitte",
     "group": "Desserts & Süßes",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Senfgurken",
@@ -1619,7 +1619,7 @@
     "id": "senfgurken",
     "group": "Eingelegtes & Vorrat",
     "image_kind": "ki-symbolfoto",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Senfgurken Variante",
@@ -1659,7 +1659,7 @@
     "image": "images/eea12e50-a8f1-42a7-9a7a-738e4d4bf71d_0.jpg",
     "id": "senfgurken-variante",
     "group": "Eingelegtes & Vorrat",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Senfkaviar - köstlich-einfach-selber machen",
@@ -1688,7 +1688,7 @@
     "image": "images/3bf9e953-81ff-4999-9328-843cce76c312_0.jpg",
     "id": "senfkaviar-koestlich-einfach-selber-machen",
     "group": "Saucen, Dips & Aufstriche",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Senfkaviar von Helmut",
@@ -1758,7 +1758,7 @@
     "id": "shrimpscocktail",
     "group": "Vorspeisen & Häppchen",
     "image_kind": "ki-symbolfoto",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Spargel - Erdbeer - Salat",
@@ -1791,7 +1791,7 @@
     "image": "images/887fb654-33d9-457d-81fd-65b9e171e4be_0.jpg",
     "id": "spargel-erdbeer-salat",
     "group": "Salate & Beilagen",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Speck-Zwiebelmarmelade",
@@ -1823,7 +1823,7 @@
     "id": "speck-zwiebelmarmelade",
     "group": "Saucen, Dips & Aufstriche",
     "image_kind": "ki-symbolfoto",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Tomaten Tatar",
@@ -1877,7 +1877,7 @@
     "image": "images/4d8768fd-9adf-47f6-8cf5-45f5e8429395_0.jpg",
     "id": "tomaten-tatar",
     "group": "Vorspeisen & Häppchen",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Veganer Karotten-Lachs",
@@ -1913,7 +1913,7 @@
     "image": "images/b457d716-e05d-49c4-8f0d-8a5de92eb7ef_0.jpg",
     "id": "veganer-karotten-lachs",
     "group": "Frühstück, Jause & Snacks",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Wiener Rotkraut",
@@ -1941,7 +1941,7 @@
     "image": "images/0a1f4954-55fa-4279-a542-9d5afc86809d_0.jpg",
     "id": "wiener-rotkraut",
     "group": "Salate & Beilagen",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "title": "Zucchini mit Ei",
@@ -1981,7 +1981,7 @@
     "id": "zucchini-mit-ei",
     "group": "Hauptgerichte",
     "image_kind": "ki-symbolfoto",
-    "trial_status": "Noch zuordnen"
+    "trial_status": "Ausprobiert"
   },
   {
     "id": "klassisches-koreanisches-chinakohl-kimchi-baechu-kimchi",
