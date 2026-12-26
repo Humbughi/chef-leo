@@ -2188,5 +2188,43 @@
     "review_note": "",
     "source_url": "https://nchfp.uga.edu/how/can/how-do-i-ferment/dill-pickles/",
     "notion_url": "https://app.notion.com/p/Prilliante-Fermentierrezepte-442a1a66706781b29e5ccd1c678d7173?pvs=25#442a1a66706781f1a2e7ea3159e044ea"
+  },
+  {
+    "id": "creme-brulee-grundrezept",
+    "title": "Crème brûlée – Grundrezept",
+    "collections": [
+      "Meine Rezepte"
+    ],
+    "course": "Dessert",
+    "categories": [
+      "Creme",
+      "Süßes",
+      "Ei"
+    ],
+    "group": "Desserts & Süßes",
+    "yield_": "4 Portionen",
+    "description": "Französische Vanillecreme mit knuspriger Karamellkruste.",
+    "prep_time": "1 Stunde",
+    "cook_time": "1 Stunde 15 Minuten",
+    "ingredients": [
+      "1 Vanilleschote",
+      "80 g Zucker",
+      "500 ml Schlagobers",
+      "200 ml Milch",
+      "6 Eidotter",
+      "70 g Rohrzucker (für die Kruste)"
+    ],
+    "directions": [
+      "Vanilleschote aufschlitzen. Das Mark herauslösen und zusammen mit der Schote in der Milch einmal aufkochen. Die Schote entfernen.",
+      "Dotter und Zucker miteinander schaumig schlagen. Das Obers untermischen und anschließend die warme Vanillemilch nach und nach unter Rühren eingießen.",
+      "Die Creme auf vier flache, hitzebeständige Förmchen verteilen. In eine Auflaufform setzen und diese bis zur halben Höhe der Förmchen mit heißem Wasser füllen.",
+      "Bei 95–100 °C im Backrohr ungefähr 75 Minuten stocken lassen. Alternativ bei 100 °C im Dampfgarer zubereiten.",
+      "Die Creme aus dem Wasserbad nehmen, abkühlen lassen und für einige Stunden in den Kühlschrank stellen.",
+      "Unmittelbar vor dem Anrichten jedes Förmchen mit einer dünnen Zuckerschicht bestreuen und diese mit dem Küchenbrenner goldbraun karamellisieren."
+    ],
+    "notes": "Anstelle von Rohrzucker funktioniert auch gewöhnlicher Kristallzucker. Vollrohrzucker gibt eine kräftigere, dunklere Karamellnote.\n\nDie Rezeptvorlage nennt als Alternative zum Brenner die heiße Unterseite eines Esslöffels. Dabei besteht Verbrennungsgefahr; ein Küchenbrenner ist vorzuziehen.\n\nGrundlage: ichkoche.at – Crème brûlée Grundrezept; übernommen aus der geteilten Recipe-Keeper-Fassung.",
+    "image": "images/symbol-creme-brulee-grundrezept.jpg",
+    "image_kind": "ki-symbolfoto",
+    "source_url": "https://recipekeeperonline.com/recipe/xYKeRy0H8k61ZENUuf65nw"
   }
 ]
