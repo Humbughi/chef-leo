@@ -6,6 +6,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent
+TRIAL_STATES = ('Ausprobiert', 'Noch ausprobieren', 'Noch zuordnen')
 
 def slug(title: str) -> str:
     title = title.lower().translate(str.maketrans({'ä':'ae','ö':'oe','ü':'ue','ß':'ss'}))
@@ -45,6 +46,7 @@ def parse_recipe(raw: str) -> dict:
             'categories':split_field(fields.get('kategorien','')),
             'collections':split_field(fields.get('sammlung','')) or ['Meine Rezepte'],
             'yield_':fields.get('portionen',''),'description':fields.get('beschreibung',''),
+            'trial_status':fields.get('erprobung','Noch zuordnen') or 'Noch zuordnen',
             'prep_time':fields.get('vorbereitung',''),'salt_time':fields.get('salzzeit',''),
             'fermentation_time':fields.get('gärdauer',''),'cook_time':fields.get('kochzeit',''),
             'ingredients':ingredients,'directions':directions,'notes':'\n\n'.join(notes),'review_note':''}
@@ -56,6 +58,7 @@ def check_catalog(path: Path) -> list:
         if not r.get('id') or r['id'] in ids: raise ValueError(f'Fehlende oder doppelte ID: {r.get("title")}')
         if not r.get('title') or r['title'].casefold() in titles: raise ValueError(f'Fehlender oder doppelter Titel: {r.get("title")}')
         ids.add(r['id']); titles.add(r['title'].casefold())
+        if r.get('trial_status', 'Noch zuordnen') not in TRIAL_STATES: raise ValueError(f'Ungültige Erprobung: {r["title"]}')
         if not r.get('group') or not r.get('image'): raise ValueError(f'Gruppe/Bild fehlt: {r["title"]}')
         rel=Path(r['image'])
         if rel.is_absolute() or '..' in rel.parts or rel.parts[0]!='images':
@@ -72,6 +75,7 @@ def main():
     parser.add_argument('--image',type=Path,help='JPG/PNG/WebP des Gerichts')
     parser.add_argument('--group',help='Kategorie für die Anzeige, z. B. Fermentierung')
     parser.add_argument('--collection',help='Sammlung (optional)')
+    parser.add_argument('--erprobung',choices=TRIAL_STATES,help='Erprobungsstatus; ohne Angabe aus dem Rezeptblock, sonst Noch zuordnen')
     parser.add_argument('--symbolfoto',action='store_true',help='KI-generiertes Symbolfoto kennzeichnen')
     parser.add_argument('--source-url')
     parser.add_argument('--notion-url')
@@ -86,6 +90,8 @@ def main():
     if any(x['id']==r['id'] or x['title'].casefold()==r['title'].casefold() for x in data):
         raise SystemExit('Rezept schon vorhanden. Bestehende Einträge werden nicht überschrieben.')
     if a.collection:r['collections']=[a.collection]
+    if a.erprobung:r['trial_status']=a.erprobung
+    if r['trial_status'] not in TRIAL_STATES:parser.error('Erprobung muss Ausprobiert, Noch ausprobieren oder Noch zuordnen sein.')
     r['group']=a.group.strip()
     ext=a.image.suffix.lower()
     if ext not in ['.jpg','.jpeg','.png','.webp'] or not a.image.is_file():parser.error('Bilddatei muss eine vorhandene JPG/PNG/WebP sein.')
