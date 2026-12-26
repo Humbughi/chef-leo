@@ -1,58 +1,125 @@
-<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prilliante Rezepte</title><style>body{margin:0;background:#090806;color:#f5eedc;font:16px system-ui}header,main{max-width:1100px;margin:auto;padding:25px}h1{color:#d7a526}a{color:#eac766}input,select{background:#1e1a10;color:white;border:1px solid #9a792d;border-radius:8px;padding:12px;margin:5px}.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:end}.filters label{display:flex;flex-direction:column;gap:4px;flex:1 1 175px;min-width:0;color:#c3b694;font-size:.85rem}.filters label.search{flex:2 1 235px}.filters input,.filters select{margin:0;box-sizing:border-box;width:100%;font-size:16px}.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:16px}.recipe-group{margin-bottom:34px}.recipe-group h2{color:#eac766;margin:0 0 15px;padding-bottom:8px;border-bottom:1px solid #655124;font-size:1.35rem}.group-count{font-size:.85rem;color:#c3b694;font-weight:400}.empty{color:#c3b694}.card:focus-visible{outline:2px solid #eac766;outline-offset:3px}@media(max-width:480px){header,main{padding:18px}.filters label{flex:1 1 100%}.recipe-group h2{font-size:1.2rem}}.card{border:1px solid #655124;border-radius:12px;overflow:hidden;cursor:pointer;background:#17130b}.card img,.placeholder{width:100%;height:160px;object-fit:cover}.placeholder{display:grid;place-items:center;font-size:60px;background:#292315}.card h3,.card p{padding:0 15px}dialog{max-width:750px;width:90%;max-height:85vh;overflow:auto;background:#15120c;color:#f5eedc;border:1px solid #b28a30;border-radius:12px}dialog img{max-width:100%;max-height:300px;object-fit:contain}button{padding:10px;cursor:pointer}li{margin:5px 0}#count{color:#c3b694}.review-note{color:#f0cf83;line-height:1.5}.ferment-link a{display:inline-block;border:1px solid #9a792d;border-radius:10px;background:#1e1a10;padding:10px 14px;text-decoration:none;font-weight:600}.ferment-link a:hover,.ferment-link a:focus-visible{outline:2px solid #eac766;outline-offset:3px}.ferment-link span{font-weight:400;color:#c3b694}@media(max-width:480px){.ferment-link span{display:block}}</style></head><body><header><a href="/">← Prilliant</a><h1>Prilliante Rezepte</h1><p>Unsere Eigenkreationen und persönlichen Rezepte.</p><p class="ferment-link"><a href="../fermentierung/">🥬 Fermentierrezepte <span>– sechs Rezepte aus Notion</span></a></p><div class="filters"><label class="search">Suche<input id="q" type="search" placeholder="Rezepte durchsuchen …" aria-label="Rezepte durchsuchen"></label><label>Sammlung<select id="filter"><option value="">Alle Sammlungen</option><option>Eigenkreation</option><option>Meine Rezepte</option></select></label><label>Kategorie<select id="category"><option value="">Alle Kategorien</option></select></label><label>Sortierung<select id="sort"><option value="grouped">Nach Kategorien</option><option value="az">Alphabetisch A–Z</option></select></label></div><p id="count" aria-live="polite"></p></header><main><div id="grid"></div></main><dialog id="detail"><button id="close">Schließen ✕</button><div id="body"></div></dialog><script>
-let recipes=[];
-const grid=document.querySelector('#grid');
-const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const groups=["Vorspeisen & Häppchen","Suppen","Hauptgerichte","Salate & Beilagen","Saucen, Dips & Aufstriche","Frühstück, Jause & Snacks","Desserts & Süßes","Eingelegtes & Vorrat","Getränke","Hausmittel","Weitere Rezepte"];
-const overrides={
-  "Asiatische Marinade für Tatar": 4,
-  "Dillsauce (Sacher)": 4,
-  "Gefüllte Eier": 0,
-  "Gurkensauce": 4,
-  "Koreanischer Gurken-Apfelsalat": 3,
-  "Libanesische Knoblauch Sauce (Toum) Aioli": 4,
-  "Majo": 4,
-  "Original französische Zwiebelsuppe": 1,
-  "Senfgurken": 7,
-  "Senfgurken Variante": 7,
-  "Senfkaviar - köstlich-einfach-selber machen": 4,
-  "Senfkaviar von Helmut": 4,
-  "Shrimpscocktail": 0,
-  "Speck-Zwiebelmarmelade": 4
-};
-const courseGroups={"Amuse Gueule":0,"Vorspeise":0,"Suppe":1,"Hauptgericht":2,"Salat":3,"Beilage":3,"Sauce":4,"Soße":4,"Dip":4,"Aufstrich":4,"Marinade":4,"Frühstück":5,"Brunch":5,"Jause":5,"Snack":5,"Dessert":6,"Eingelegtes":7,"Getränk":8,"Hausmittel":9};
-const groupOf=r=>{
-  if(Object.hasOwn(overrides,r.title))return overrides[r.title];
-  if(r.categories.includes('Suppe'))return 1;
-  if(r.categories.some(c=>['Eingelegtes','Saures'].includes(c))&&r.course==='Beilage')return 7;
-  if(r.categories.some(c=>['Marinaden','Soße','Sauce','Aufstrich','Topping'].includes(c))&&['Brunch','Beilage','Dip'].includes(r.course))return 4;
-  return Object.hasOwn(courseGroups,r.course)?courseGroups[r.course]:10;
-};
-const category=document.querySelector('#category');
-const sort=document.querySelector('#sort');
-const de=new Intl.Collator('de-AT',{sensitivity:'base',numeric:true});
-const card=r=>`<article class="card" data-id="${recipes.indexOf(r)}" tabindex="0" role="button" aria-label="${esc(r.title)} öffnen">${r.image?`<img loading="lazy" src="${esc(r.image)}" alt="">`:'<div class="placeholder">🍽️</div>'}<h3>${esc(r.title)}</h3><p>${esc(r.collections.join(' · '))}</p>${r.review_note?'<p class="review-note">Angaben noch offen</p>':''}</article>`;
-function render(){
-  const q=document.querySelector('#q').value.trim().toLocaleLowerCase('de');
-  const f=document.querySelector('#filter').value;
-  const g=category.value;
-  const a=recipes.filter(r=>(!f||r.collections.includes(f))&&(g===''||String(groupOf(r))===g)&&[r.title,...r.ingredients,...r.categories,groups[groupOf(r)]].join(' ').toLocaleLowerCase('de').includes(q)).sort((a,b)=>de.compare(a.title,b.title));
-  document.querySelector('#count').textContent=a.length+(a.length===1?' Rezept':' Rezepte');
-  if(!a.length){grid.innerHTML='<p class="empty">Keine passenden Rezepte gefunden.</p>';return;}
-  if(sort.value==='az'){grid.innerHTML='<div class="cards">'+a.map(card).join('')+'</div>';return;}
-  grid.innerHTML=groups.map((label,i)=>{
-    const entries=a.filter(r=>groupOf(r)===i);
-    return entries.length?`<section class="recipe-group"><h2>${esc(label)} <span class="group-count">(${entries.length})</span></h2><div class="cards">${entries.map(card).join('')}</div></section>`:'';
-  }).join('');
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Prilliante Rezepte – persönliche Kochsammlung mit Vorspeisen, Hauptgerichten, Desserts, Fermenten und mehr."><title>Prilliante Rezepte</title><style>:root{color-scheme:dark;--bg:#090806;--panel:#17130b;--line:#655124;--gold:#eac766;--ivory:#f5eedc;--muted:#c3b694}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ivory);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--gold)}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.header,.content{max-width:1180px;margin:auto;padding:20px 24px}.header{padding-top:22px;padding-bottom:12px}.back{font-size:.92rem;text-decoration:none}.eyebrow{font-weight:600;letter-spacing:.16em;color:var(--gold);font-size:.75rem;text-transform:uppercase;margin:1.9rem 0 .45rem}h1{font-size:clamp(2rem,5vw,3.8rem);font-weight:600;letter-spacing:-.04em;color:#d7a526;margin:0;line-height:1.1}.lead{color:var(--muted);max-width:700px;margin:.7rem 0 1.5rem}.filter-panel{border:1px solid var(--line);border-radius:16px;padding:15px 16px;background:linear-gradient(130deg,#17130b,#100e09);box-shadow:0 12px 30px #0005}.filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:12px;align-items:end}.filters label{display:block;color:var(--muted);font-size:.85rem;font-weight:600;min-width:0}.filters input,.filters select{margin-top:5px;width:100%;border:1px solid #987b39;border-radius:9px;padding:11px 12px;color:var(--ivory);background:#211b10;font:inherit;font-size:16px}.search-wrap{position:relative}.search-wrap input{padding-right:40px}.clear-search{position:absolute;right:5px;bottom:5px;border:none;border-radius:6px;padding:6px 9px;background:transparent;color:var(--muted);font-size:19px;cursor:pointer}.toolbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin:.85rem 0 0}.count{margin:0;font-size:.95rem;color:var(--muted)}.chip{background:transparent;color:var(--gold);text-decoration:none;border:1px solid var(--line);padding:6px 10px;border-radius:999px;font:inherit;font-size:.85rem;cursor:pointer}.chip:hover{background:#282113}.recipe-group{margin:16px 0 36px}.recipe-group h2{color:var(--gold);font-size:1.35rem;margin:0 0 15px;padding-bottom:8px;border-bottom:1px solid var(--line)}.group-count{font-size:.88rem;font-weight:400;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:16px}.card{position:relative;display:flex;flex-direction:column;background:var(--panel);border:1px solid #55441f;border-radius:13px;overflow:hidden;min-width:0;transition:border-color .15s,transform .15s}.card:hover{border-color:var(--gold);transform:translateY(-2px)}.card-open{display:flex;flex-direction:column;flex:1;padding:0;border:0;text-align:left;background:transparent;color:inherit;cursor:pointer;min-width:0;font:inherit}.card-image{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#2b2517}.card-body{padding:14px 15px 16px;flex:1;display:flex;flex-direction:column;gap:6px}.card-title{font-size:1.08rem;font-weight:650;line-height:1.28;overflow-wrap:anywhere}.card-meta{font-size:.82rem;color:var(--muted);margin-top:auto}.card-badge{align-self:flex-start;border-radius:999px;border:1px solid #6c582a;padding:3px 8px;font-size:.7rem;color:var(--gold);text-transform:uppercase;letter-spacing:.04em}.symbol-label{font-size:.72rem;color:var(--muted);font-weight:400}.review-note{color:#f0cf83;line-height:1.5}.review{color:#f0cf83;font-size:.78rem}.empty{padding:30px;text-align:center;border:1px dashed var(--line);border-radius:14px;color:var(--muted)}
+dialog{background:#15120c;color:var(--ivory);border:1px solid #b28a30;border-radius:16px;width:min(760px,calc(100% - 24px));max-height:90vh;padding:0;overflow:auto;box-shadow:0 18px 100px #0009}dialog::backdrop{background:#000b}.detail-toolbar{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;border-bottom:1px solid #55441f;background:#15120cf2;backdrop-filter:blur(10px)}.detail-toolbar button,.primary{font:inherit;font-size:.88rem;border:1px solid #9a792d;border-radius:8px;background:#272012;color:var(--gold);padding:9px 12px;cursor:pointer}.detail-toolbar button:hover,.primary:hover{background:#3c2d10}.detail-content{padding:20px 24px 28px}.detail-content h2{margin:0 0 12px;line-height:1.15;color:var(--gold);font-size:clamp(1.7rem,4vw,2.4rem);overflow-wrap:anywhere}.detail-content h3{margin:24px 0 8px;color:var(--gold);font-size:1.18rem;border-bottom:1px solid var(--line);padding-bottom:6px}.detail-figure{margin:14px 0}.detail-image{display:block;width:100%;max-height:370px;object-fit:contain;background:#0d0b07;border-radius:10px}.detail-figure figcaption{font-size:.78rem;color:var(--muted);margin-top:3px}.details-meta{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.details-meta span{display:inline-block;font-size:.8rem;color:var(--muted);background:#211b10;border:1px solid #493c21;border-radius:8px;padding:6px 9px}.detail-content ul,.detail-content ol{padding-left:1.5rem}.detail-content li{margin:.5rem 0}.detail-note{white-space:pre-line}.detail-content p{margin:8px 0}.sources{font-size:.88rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 0}.status{font-size:.8rem;color:var(--muted)}.footer{max-width:1180px;padding:24px;margin:auto;color:var(--muted);font-size:.8rem;border-top:1px solid var(--line)}
+@media(max-width:850px){.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filters .search{grid-column:1/-1}.cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))}}
+@media(max-width:500px){.header,.content{padding:16px}.filter-panel{padding:11px}.filters{gap:9px}.filters .sort{grid-column:1/-1}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card-body{padding:10px;gap:5px}.card-title{font-size:.97rem}.card-meta{font-size:.75rem}.recipe-group h2{font-size:1.15rem}.detail-content{padding:16px}.detail-toolbar{padding:10px}.detail-toolbar button{font-size:.82rem}.footer{padding:16px}}
+@media(max-width:340px){.cards{grid-template-columns:1fr}.filters{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}</style></head>
+<body><header class="header"><nav><a class="back" href="/">← Prilliant</a></nav><p class="eyebrow">Prilliant · Persönliche Kochsammlung</p><h1>Prilliante Rezepte</h1><p class="lead">Unsere Eigenkreationen, bewährten Lieblingsgerichte und neuen Küchenexperimente.</p>
+<div class="filter-panel"><div class="filters">
+<label class="search">Suche<div class="search-wrap"><input id="q" type="search" placeholder="Rezept, Zutat oder Stichwort …" autocomplete="off" aria-label="Rezepte durchsuchen"><button id="clearSearch" class="clear-search" type="button" aria-label="Suche löschen" hidden>×</button></div></label>
+<label>Sammlung<select id="collection"><option value="">Alle Sammlungen</option></select></label>
+<label>Kategorie<select id="category"><option value="">Alle Kategorien</option></select></label>
+<label class="sort">Sortierung<select id="sort"><option value="grouped">Nach Kategorien</option><option value="az">Alphabetisch A–Z</option></select></label></div>
+<div class="toolbar"><p id="count" class="count" aria-live="polite">Rezepte werden geladen …</p><div><button type="button" id="fermentFilter" class="chip">🥬 Fermentierung</button> <button type="button" id="resetFilters" class="chip">Alle Rezepte</button></div></div></div></header>
+<main class="content" id="grid" aria-label="Rezeptübersicht"></main>
+<dialog id="detail" aria-labelledby="detailTitle"><div class="detail-toolbar"><button id="close" type="button">← Schließen</button><button id="copy" type="button">Recipe Keeper kopieren</button></div><div class="detail-content"><p id="copyStatus" class="status" role="status"></p><h2 id="detailTitle"></h2><div id="detailBody"></div></div></dialog>
+<footer class="footer">Prilliant.at · Rezepte <span aria-hidden="true">·</span> <a href="/">Übersicht</a></footer>
+<script>
+let recipes=[],activeRecipe=null,lastButton=null;
+const groupOrder=["Vorspeisen & Häppchen","Suppen","Hauptgerichte","Salate & Beilagen","Saucen, Dips & Aufstriche","Frühstück, Jause & Snacks","Desserts & Süßes","Eingelegtes & Vorrat","Fermentierung","Getränke","Hausmittel","Weitere Rezepte"];
+const $=s=>document.querySelector(s);
+const safe=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const arr=x=>Array.isArray(x)?x:[];
+const collator=new Intl.Collator('de-AT',{sensitivity:'base',numeric:true});
+const normalize=s=>String(s??'').toLocaleLowerCase('de').replace(/ß/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const german=s=>normalize(String(s??'').toLocaleLowerCase('de').replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue'));
+const groupOf=r=>r.group||'Weitere Rezepte';
+const sourceUrl=s=>{try {const u=new URL(String(s));return u.protocol==='https:'?u.href:''}catch{return ''}};
+const assetUrl=s=>{const str=String(s??'');return /^images\/[a-z0-9._%+-]+$/i.test(str)?str:''};
+const searchSource=r=>[r.title,r.description,r.course,r.group,r.yield_,r.notes,r.prep_time,r.cook_time,r.salt_time,r.fermentation_time,...arr(r.collections),...arr(r.categories),...arr(r.ingredients),...arr(r.directions)].filter(Boolean).join(' ');
+const terms=q=>q.trim().split(/\s+/).filter(Boolean);
+function matches(r,q,collection,group){
+ if(collection&&!arr(r.collections).includes(collection))return false;
+ if(group&&groupOf(r)!==group)return false;
+ const s=searchSource(r),n=normalize(s),g=german(s);
+ return terms(q).every(t=>n.includes(normalize(t))||g.includes(german(t)));
 }
-grid.addEventListener('click',e=>{let card=e.target.closest('[data-id]');if(!card)return;let r=recipes[+card.dataset.id];document.querySelector('#body').innerHTML=`<h2>${esc(r.title)}</h2>${r.review_note?`<p class="review-note">${esc(r.review_note)}</p>`:''}${r.image?`<img src="${esc(r.image)}" alt="">`:''}<p>${esc(r.collections.join(' · '))} ${esc(r.course)} ${r.yield_?' · Portionen: '+esc(r.yield_):''}</p><h3>Zutaten</h3>${r.ingredients.length?`<ul>${r.ingredients.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'<p>Die Zutatenliste fehlt noch.</p>'}<h3>Zubereitung</h3>${r.directions.length?r.directions.map(x=>`<p>${esc(x)}</p>`).join(''):'<p>Die Zubereitung fehlt noch.</p>'}${r.notes?`<h3>Notizen</h3>${r.notes.split(/\n\s*\n/).map(x=>`<p>${esc(x)}</p>`).join('')}`:''}`;document.querySelector('#detail').showModal()});document.querySelector('#close').onclick=()=>document.querySelector('#detail').close();
-grid.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-id]')){e.preventDefault();e.target.click()}});
-document.querySelector('#q').oninput=render;
-document.querySelector('#filter').onchange=render;
-category.onchange=render;
-sort.onchange=render;
-fetch('recipes.json?v=redaktion-20261109').then(r=>{if(!r.ok)throw new Error('Rezepte konnten nicht geladen werden');return r.json()}).then(x=>{
-  recipes=x;
-  category.innerHTML='<option value="">Alle Kategorien</option>'+groups.map((label,i)=>recipes.some(r=>groupOf(r)===i)?`<option value="${i}">${esc(label)}</option>`:'').join('');
-  render();
-}).catch(()=>{document.querySelector('#count').textContent='Rezepte konnten nicht geladen werden. Bitte lade die Seite erneut.'});
-</script></body></html>
+function unique(a){return [...new Set(a.filter(Boolean))]}
+function groupsInData(){const all=unique(recipes.map(groupOf));return [...groupOrder.filter(g=>all.includes(g)),...all.filter(g=>!groupOrder.includes(g)).sort(collator.compare)]}
+function options(el,labels,first){el.innerHTML='<option value="">'+safe(first)+'</option>'+labels.map(x=>'<option value="'+safe(x)+'">'+safe(x)+'</option>').join('')}
+function card(r){
+ const image=assetUrl(r.image);
+ return '<article class="card"><button class="card-open" type="button" data-id="'+safe(r.id)+'" aria-label="'+safe(r.title)+' öffnen">'+
+ '<img class="card-image" loading="lazy" decoding="async" src="'+safe(image)+'" alt="">'+
+ '<span class="card-body"><span class="card-title">'+safe(r.title)+'</span><span class="card-meta">'+safe(arr(r.collections).join(' · ')||groupOf(r))+'</span>'+
+ (r.image_kind==='ki-symbolfoto'?'<span class="symbol-label">KI-Symbolfoto</span>':'')+
+ (r.review_note?'<span class="review">Angaben noch offen</span>':'')+'</span></button></article>'
+}
+function showState(){
+ const url=new URL(location.href);
+ const filters={suche:$('#q').value.trim(),sammlung:$('#collection').value,kategorie:$('#category').value,sortierung:$('#sort').value==='az'?'az':''};
+ for(const [k,v] of Object.entries(filters)){if(v)url.searchParams.set(k,v);else url.searchParams.delete(k)}
+ history.replaceState(null,'',url);
+}
+function render(updateUrl=false){
+ const q=$('#q').value,f=$('#collection').value,g=$('#category').value,az=$('#sort').value==='az';
+ const items=recipes.filter(r=>matches(r,q,f,g)).sort((a,b)=>collator.compare(a.title,b.title));
+ $('#count').textContent=items.length+' von '+recipes.length+' Rezepten';
+ $('#clearSearch').hidden=!q;
+ if(!items.length){$('#grid').innerHTML='<div class="empty">Keine passenden Rezepte gefunden. <button class="chip" type="button" data-reset>Filter zurücksetzen</button></div>'}
+ else if(az){$('#grid').innerHTML='<div class="cards">'+items.map(card).join('')+'</div>'}
+ else{$('#grid').innerHTML=groupsInData().map(label=>{const entries=items.filter(r=>groupOf(r)===label);return entries.length?'<section class="recipe-group"><h2>'+safe(label)+' <span class="group-count">('+entries.length+')</span></h2><div class="cards">'+entries.map(card).join('')+'</div></section>':''}).join('')}
+ if(updateUrl)showState();
+}
+function reset(){ $('#q').value='';$('#collection').value='';$('#category').value='';$('#sort').value='grouped';render(true) }
+function detailText(r){
+ return [r.title,r.description?'Beschreibung: '+r.description:'',r.yield_?'Portionen: '+r.yield_:'',r.course?'Rezeptart: '+r.course:'',arr(r.categories).length?'Kategorien: '+r.categories.join(', '):'',arr(r.collections).length?'Sammlung: '+r.collections.join(', '):'',r.prep_time?'Vorbereitung: '+r.prep_time:'',r.cook_time?'Kochzeit: '+r.cook_time:'',r.salt_time?'Salzzeit: '+r.salt_time:'',r.fermentation_time?'Gärdauer: '+r.fermentation_time:'','\nZutaten',...arr(r.ingredients).map(x=>'- '+x),'\nZubereitung',...arr(r.directions).map((x,i)=>(i+1)+'. '+x),r.notes?'\nNotes\n'+r.notes:'',r.review_note?'Prüfhinweis: '+r.review_note:'',r.source_url?'Quelle: '+r.source_url:''].filter(Boolean).join('\n')
+}
+function meta(text){return text?'<span>'+safe(text)+'</span>':''}
+function openRecipe(r,button=null){
+ activeRecipe=r;lastButton=button;
+ const url=new URL(location.href);url.searchParams.set('rezept',r.id);history.replaceState(null,'',url);
+ const img=assetUrl(r.image),src=sourceUrl(r.source_url),notion=sourceUrl(r.notion_url);
+ $('#detailTitle').textContent=r.title;
+ $('#detailBody').innerHTML=(r.description?'<p>'+safe(r.description)+'</p>':'')+
+ (img?'<figure class="detail-figure"><img class="detail-image" src="'+safe(img)+'" alt="'+safe(r.image_kind==='ki-symbolfoto'?'KI-Symbolfoto: '+r.title:r.title)+'">'+(r.image_kind==='ki-symbolfoto'?'<figcaption>KI-generiertes Symbolfoto</figcaption>':'')+'</figure>':'')+
+ '<div class="details-meta">'+meta(groupOf(r))+meta(arr(r.collections).join(' · '))+meta(r.yield_?'Portionen: '+r.yield_:'')+meta(r.prep_time?'Vorbereitung: '+r.prep_time:'')+meta(r.cook_time?'Kochzeit: '+r.cook_time:'')+meta(r.salt_time?'Salzzeit: '+r.salt_time:'')+meta(r.fermentation_time?'Gärdauer: '+r.fermentation_time:'')+'</div>'+
+ (r.review_note?'<p class="review-note">'+safe(r.review_note)+'</p>':'')+
+ '<h3>Zutaten</h3>'+(arr(r.ingredients).length?'<ul>'+r.ingredients.map(x=>'<li>'+safe(x)+'</li>').join('')+'</ul>':'<p>Die Zutatenliste fehlt noch.</p>')+
+ '<h3>Zubereitung</h3>'+(arr(r.directions).length?'<ol>'+r.directions.map(x=>'<li>'+safe(x)+'</li>').join('')+'</ol>':'<p>Die Zubereitung fehlt noch.</p>')+
+ (r.notes?'<h3>Notes / Hinweise</h3><div class="detail-note">'+safe(r.notes)+'</div>':'')+
+ '<div class="sources">'+(src?'<a href="'+safe(src)+'" target="_blank" rel="noopener noreferrer">Rezeptgrundlage ↗</a>':'')+(notion?'<a href="'+safe(notion)+'" target="_blank" rel="noopener noreferrer">Original in Notion ↗</a>':'')+'</div>';
+ $('#copyStatus').textContent='';
+ if(!$('#detail').open)$('#detail').showModal();$('#detail').scrollTop=0;$('#close').focus()
+}
+function closeRecipe(){
+ if($('#detail').open)$('#detail').close();
+}
+async function copyRecipe(){
+ if(!activeRecipe)return;
+ const t=detailText(activeRecipe);
+ try{await navigator.clipboard.writeText(t);$('#copyStatus').textContent='Rezept kopiert.'}
+ catch{const a=document.createElement('textarea');a.value=t;$('#detail').appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch{};a.remove();$('#copyStatus').textContent=ok?'Rezept kopiert.':'Kopieren nicht möglich.'}
+}
+$('#grid').addEventListener('click',e=>{
+ const resetButton=e.target.closest('[data-reset]');if(resetButton){reset();return;}
+ const button=e.target.closest('[data-id]');if(!button)return;const r=recipes.find(x=>x.id===button.dataset.id);if(r)openRecipe(r,button)
+});
+$('#close').addEventListener('click',closeRecipe);
+$('#copy').addEventListener('click',copyRecipe);
+$('#detail').addEventListener('close',()=>{activeRecipe=null;const url=new URL(location.href);url.searchParams.delete('rezept');history.replaceState(null,'',url);if(lastButton)lastButton.focus()});
+$('#detail').addEventListener('click',e=>{if(e.target===$('#detail'))closeRecipe()});
+$('#q').addEventListener('input',()=>render(true));
+$('#collection').addEventListener('change',()=>render(true));
+$('#category').addEventListener('change',()=>render(true));
+$('#sort').addEventListener('change',()=>render(true));
+$('#clearSearch').addEventListener('click',()=>{$('#q').value='';render(true);$('#q').focus()});
+$('#resetFilters').addEventListener('click',reset);
+$('#fermentFilter').addEventListener('click',()=>{$('#q').value='';$('#collection').value='Fermentierung';$('#category').value='';render(true)});
+fetch('recipes.json?v=20261226-unified-1',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('load');return r.json()}).then(data=>{
+ recipes=data;
+ const url=new URL(location.href), params=url.searchParams;
+ options($('#collection'),unique(recipes.flatMap(r=>arr(r.collections))).sort(collator.compare),'Alle Sammlungen');
+ options($('#category'),groupsInData(),'Alle Kategorien');
+ $('#q').value=params.get('suche')||'';
+ if(unique(recipes.flatMap(r=>arr(r.collections))).includes(params.get('sammlung')))$('#collection').value=params.get('sammlung');
+ if(groupsInData().includes(params.get('kategorie')))$('#category').value=params.get('kategorie');
+ if(params.get('sortierung')==='az')$('#sort').value='az';
+ render();
+ const match=recipes.find(r=>r.id===params.get('rezept'));if(match)openRecipe(match)
+}).catch(()=>{$('#count').textContent='Rezepte konnten nicht geladen werden. Bitte lade die Seite erneut.'});
+</script>
+</body></html>

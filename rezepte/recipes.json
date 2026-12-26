@@ -13,7 +13,9 @@
     "directions": [],
     "notes": "",
     "image": "images/ackerschachtelhalm-sud.jpg",
-    "review_note": "Zutaten und Zubereitung fehlen noch."
+    "review_note": "Zutaten und Zubereitung fehlen noch.",
+    "id": "ackerschachtelhalm-sud",
+    "group": "Hausmittel"
   },
   {
     "title": "Asiatische Marinade für Tatar",
@@ -45,7 +47,9 @@
       "Die Marinade eignet sich für Fleisch- und Fischtatar. Den Dotter nur bei Fleisch verwenden."
     ],
     "notes": "",
-    "image": "images/7636f320-cb3b-4892-bd1f-d85c4925c840_0.jpg"
+    "image": "images/7636f320-cb3b-4892-bd1f-d85c4925c840_0.jpg",
+    "id": "asiatische-marinade-fuer-tatar",
+    "group": "Saucen, Dips & Aufstriche"
   },
   {
     "title": "Avocado-Tatar",
@@ -77,7 +81,9 @@
       "4. Keine Limetten nehmen, das hatte ich auch versucht, aber dann schmeckt man die Avocado nicht mehr."
     ],
     "notes": "",
-    "image": "images/0d221042-a0e9-4bb1-9d4e-e9c443575677_0.jpg"
+    "image": "images/0d221042-a0e9-4bb1-9d4e-e9c443575677_0.jpg",
+    "id": "avocado-tatar",
+    "group": "Vorspeisen & Häppchen"
   },
   {
     "title": "Beef Tartare ala Helmut",
@@ -109,7 +115,9 @@
       "Alles schön vermischen und mit Dessertringen portionieren"
     ],
     "notes": "",
-    "image": "images/beef-tartare-ala-helmut.jpg"
+    "image": "images/beef-tartare-ala-helmut.jpg",
+    "id": "beef-tartare-ala-helmut",
+    "group": "Vorspeisen & Häppchen"
   },
   {
     "title": "Beef Tartare ala Helmut  Halloween Version",
@@ -141,7 +149,9 @@
       "Fleisch zerkleinern, besser in diesem Fall ist faschieren, um die Struktur eines Gehirns nachzubilden. Mit den anderen Zutaten vermischen. Dann mit Gefühl in eine runde Schale drücken. Herausstürzen, mit den Händen oval formen, mit Essstäbchen in der Mitte etwas eindrücken, damit es wie ein Gehirn aussieht. Portionieren."
     ],
     "notes": "",
-    "image": "images/7effdebb-f651-46e2-82f2-ae6663649373_0.jpg"
+    "image": "images/7effdebb-f651-46e2-82f2-ae6663649373_0.jpg",
+    "id": "beef-tartare-ala-helmut-halloween-version",
+    "group": "Vorspeisen & Häppchen"
   },
   {
     "title": "Beuscherl",
@@ -191,7 +201,9 @@
       "Herz und Lunge in dünne, kurze Streifen schneiden, wobei eventuell vorhandene Knorpel zu entfernen sind. Dann in Fett das Mehl und eine Prise Zucker unter ständigem Rühren braun rösten, das gehackte Beuschelkräutl dazugeben, kurz mitrösten, mit einem kräftigen Spritzer Weinessig abschrecken und sofort mit geseihter Beuschelsuppe aufgießen; diese Sauce 1/2 Stunde verkochen lassen, dann auf das Beuschel passieren. Während es zum Aufkochen kommt, mit Senf, Zitronensaft, Salz, Majoran und Essig abschmecken und alles noch 1/4 Stunde ziehen lassen. Auf die gleiche Art können Schweins- und Schöpsen- beuschel zubereitet werden. Beilage: Semmelknödel, Serviettenknödel oder Grießstrudel"
     ],
     "notes": "",
-    "image": "images/beuscherl.jpg"
+    "image": "images/beuscherl.jpg",
+    "id": "beuscherl",
+    "group": "Hauptgerichte"
   },
   {
     "title": "Coleslaw",
@@ -229,7 +241,9 @@
       "9. Du kannst den amerikanischen Krautsalat direkt servieren oder im Kühlschrank abgedeckt aufbewahren."
     ],
     "notes": "",
-    "image": "images/10043de4-23e8-445e-ade2-cfb4b02ff64a_0.jpg"
+    "image": "images/10043de4-23e8-445e-ade2-cfb4b02ff64a_0.jpg",
+    "id": "coleslaw",
+    "group": "Salate & Beilagen"
   },
   {
     "title": "Coleslaw mit Rotkraut à la Chef Leo",
@@ -264,7 +278,10 @@
       "Mindestens 1 Stunde, besser über Nacht, im Kühlschrank ziehen lassen."
     ],
     "notes": "Am nächsten Tag schmeckt der Coleslaw meist noch besser.\n\nWer es würziger mag, kann 1 TL Dijon-Senf ergänzen.\n\nEin Schuss Apfelessig sorgt für zusätzliche Frische.\n\nPasst hervorragend zu Burgern, Pulled Pork, Ripperln, Grillhendl oder Steak.\n\nDie kleine Prise MSG rundet den Geschmack ab, ohne hervorzustechen – mein kleines Küchengeheimnis. 😉",
-    "image": ""
+    "image": "images/symbol-coleslaw-mit-rotkraut-a-la-chef-leo.jpg",
+    "id": "coleslaw-mit-rotkraut-a-la-chef-leo",
+    "group": "Salate & Beilagen",
+    "image_kind": "ki-symbolfoto"
   },
   {
     "title": "Cremeschnitten",
@@ -311,7 +328,9 @@
     ],
     "notes": "",
     "image": "images/3976ddbb-544a-45b3-a1a8-8d76b8a1a159_0.jpg",
-    "review_note": "Die Gelatinemenge ist noch zu klären: In der Zutatenliste stehen 10 Blatt, in der Zubereitung 5 Blatt."
+    "review_note": "Die Gelatinemenge ist noch zu klären: In der Zutatenliste stehen 10 Blatt, in der Zubereitung 5 Blatt.",
+    "id": "cremeschnitten",
+    "group": "Desserts & Süßes"
   },
   {
     "title": "Dillsauce (Sacher)",
@@ -337,7 +356,9 @@
       "Dillsauce auf einfache Art: Man versetzt eine unlegierte Kalbseinmachsauce oder eine Sauce Béchamel reichlich mit gehacktem Dillkraut, gibt Sauerrahm bei, schmeckt mit Essig, einer Spur Zucker und etwas weißem Pfeffer"
     ],
     "notes": "",
-    "image": "images/5537c5b4-fcf7-45fd-8335-2b2a4bf03073_0.jpg"
+    "image": "images/5537c5b4-fcf7-45fd-8335-2b2a4bf03073_0.jpg",
+    "id": "dillsauce-sacher",
+    "group": "Saucen, Dips & Aufstriche"
   },
   {
     "title": "Eieraufstrich",
@@ -370,7 +391,9 @@
       "Umrühren und mit Salz und Pfeffer abschmecken."
     ],
     "notes": "",
-    "image": "images/6c0826ac-0d96-44d6-ae40-0c4d02d5ec50_0.jpg"
+    "image": "images/6c0826ac-0d96-44d6-ae40-0c4d02d5ec50_0.jpg",
+    "id": "eieraufstrich",
+    "group": "Saucen, Dips & Aufstriche"
   },
   {
     "title": "Eierlikör",
@@ -397,7 +420,9 @@
       "5. Ergibt etwa eine 0,7 l und eine 0,5 l Flasche, also 1,2 l."
     ],
     "notes": "",
-    "image": "images/77cd5a73-54a8-46be-ac3f-0a6ad513badd_0.jpg"
+    "image": "images/77cd5a73-54a8-46be-ac3f-0a6ad513badd_0.jpg",
+    "id": "eierlikoer",
+    "group": "Getränke"
   },
   {
     "title": "Eierreis",
@@ -439,7 +464,10 @@
       "Fertig"
     ],
     "notes": "",
-    "image": ""
+    "image": "images/symbol-eierreis.jpg",
+    "id": "eierreis",
+    "group": "Salate & Beilagen",
+    "image_kind": "ki-symbolfoto"
   },
   {
     "title": "Eiskonfekt – Klassisch & Cremig",
@@ -473,7 +501,9 @@
       "Kalt servieren und auch kalt lagern."
     ],
     "notes": "",
-    "image": "images/ef1c3be9-1eaa-4283-b589-b973f7287365_0.jpg"
+    "image": "images/ef1c3be9-1eaa-4283-b589-b973f7287365_0.jpg",
+    "id": "eiskonfekt-klassisch-cremig",
+    "group": "Desserts & Süßes"
   },
   {
     "title": "Fenchel - Orangen - Salat alla Siciliana",
@@ -503,7 +533,9 @@
       "3. Fenchel und Fenchelgrün gut trocknen. Den Fenchel in sehr feine Spalten schneiden. Ingwer schälen und mit Fenchelgrün und Walnüssen hacken. In einer großen Schüssel Fenchel, Orangenstücke, die Ingwermischung, Oliven und dünn geschnittene Zwiebelringe mischen. Salzen, mit Olivenöl, Orangensaft und wenig Essig marinieren. Den Salat mit Minzeblättern dekoriert servieren."
     ],
     "notes": "",
-    "image": "images/c3341be7-92ae-47f8-b212-0c5b79e89914_0.jpg"
+    "image": "images/c3341be7-92ae-47f8-b212-0c5b79e89914_0.jpg",
+    "id": "fenchel-orangen-salat-alla-siciliana",
+    "group": "Salate & Beilagen"
   },
   {
     "title": "Gebeizter Lachs (Graved Lachs) nach Plachutta",
@@ -531,7 +563,9 @@
       "4. Dill und Gewürze abstreifen, abwaschen, abtrocknen, mit gehackten Dillspitzen bestreuen. Anpressen, in hauchdünne Scheiben schneiden."
     ],
     "notes": "VARIATIONEN • Fügen Sie den Gewürzen etwas Pökelsalz bei. • Verwenden Sie statt Wacholderbeeren Korianderkörner. • Variieren Sie in der Wahl der Fische. • Für Wolfsbarsch nehmen Sie Fenchelkraut statt Dill.",
-    "image": "images/b054296b-6c27-4e63-972a-80abe3ba26c7_0.jpg"
+    "image": "images/b054296b-6c27-4e63-972a-80abe3ba26c7_0.jpg",
+    "id": "gebeizter-lachs-graved-lachs-nach-plachutta",
+    "group": "Frühstück, Jause & Snacks"
   },
   {
     "title": "Gefüllte Eier",
@@ -565,7 +599,9 @@
       "Die halbierten Eier mit der Creme mittels Dressiersack füllen und mit den Toppings garnieren"
     ],
     "notes": "",
-    "image": "images/028dd3d3-8523-4810-be20-054dbbc0c830_0.jpg"
+    "image": "images/028dd3d3-8523-4810-be20-054dbbc0c830_0.jpg",
+    "id": "gefuellte-eier",
+    "group": "Vorspeisen & Häppchen"
   },
   {
     "title": "Geröstete Leber",
@@ -593,7 +629,10 @@
       "Man kann einen Schuss Wein dazugeben, oder mit etwas Essig oder Zitronensaft abrunden"
     ],
     "notes": "Siehe Plachutta oder Sacher Seite 326",
-    "image": ""
+    "image": "images/symbol-geroestete-leber.jpg",
+    "id": "geroestete-leber",
+    "group": "Hauptgerichte",
+    "image_kind": "ki-symbolfoto"
   },
   {
     "title": "Geschichtetes Tomaten-Tartar mit Ziegenkäsecreme & fruchtig-säuerlichen Agar-Perlen",
@@ -638,7 +677,10 @@
       "Anrichten: Servierringe abheben, Tomatentatar glattstreichen, Perlen darüberstreuen. Optional mit Basilikum oder Mikrogrün dekorieren. Mit Crostini servieren."
     ],
     "notes": "",
-    "image": ""
+    "image": "images/symbol-geschichtetes-tomaten-tartar-mit-ziegenkaesecreme-fruchtig-saeuerlichen-agar-perlen.jpg",
+    "id": "geschichtetes-tomaten-tartar-mit-ziegenkaesecreme-fruchtig-saeuerlichen-agar-perlen",
+    "group": "Vorspeisen & Häppchen",
+    "image_kind": "ki-symbolfoto"
   },
   {
     "title": "Große herzhafte Waffel-Stanitzel",
@@ -673,7 +715,10 @@
       "Räucherforelle mit feinen, gut abgetrockneten Apfelstiften und einem Klecks Sauerrahm einfüllen."
     ],
     "notes": "",
-    "image": ""
+    "image": "images/symbol-grosse-herzhafte-waffel-stanitzel.jpg",
+    "id": "grosse-herzhafte-waffel-stanitzel",
+    "group": "Vorspeisen & Häppchen",
+    "image_kind": "ki-symbolfoto"
   },
   {
     "title": "Gurkensauce",
@@ -701,7 +746,10 @@
       "Gurken entkernen und mit etwas Salz, Pfeffer, gehacktem Knoblauch, etwas Essig und Dille marinieren. Zucker in Butter anschwitzen, etwas karamellisieren, feingehackte Zwiebel darin glasig andünsten, Gurken und deren Saft hinzufügen. Mit Mehl stauben und Rahm binden. Mit Wasser oder Suppe aufgießen und ziehen lassen. Mit Essig abschmecken. Eventuell Zitronensaft"
     ],
     "notes": "",
-    "image": ""
+    "image": "images/symbol-gurkensauce.jpg",
+    "id": "gurkensauce",
+    "group": "Saucen, Dips & Aufstriche",
+    "image_kind": "ki-symbolfoto"
   },
   {
     "title": "Halloween-Grabsteine aus Parmesan – Knusprige Käsecracker",
@@ -731,7 +779,10 @@
       "Mit einem feinen Pinsel oder Zahnstocher kleine Kreuze oder RIP-Schriftzüge aus schwarzer Olivenpaste auftragen. Nur sehr wenig Paste verwenden, damit die Oberfläche knusprig bleibt."
     ],
     "notes": "Serviervorschlag Pro Portion zwei unterschiedlich große Parmesan-Grabsteine hinter einem 125-g-Beef-Tatar in Gehirnform platzieren. Das Tatar auf einem kleinen Bett aus eingelegten roten Zwiebeln anrichten. Seitlich einige Fächergurken dekorativ auffächern. Die Grabsteine leicht schräg aufstellen, sodass sie wie alte, verwitterte Friedhofssteine wirken. Tipps & Tricks Besonders knusprig: Den Käse gleichmäßig dünn verteilen und vollständig auskühlen lassen. Ohne Mehl: Die Cracker funktionieren auch mit reinem Parmesan. Sie werden etwas filigraner und können stärker auseinanderlaufen. Formstabilität: Falls der Käse beim Backen zerläuft, die Konturen unmittelbar nach dem Herausnehmen nachschneiden. Verwitterte Optik: Die Ränder bewusst etwas unregelmäßig gestalten und mit schwarzem Pfeffer bestreuen. RIP-Schriftzug: Mit einem Zahnstocher und sehr wenig schwarzer Olivenpaste auftragen. Vorbereitung: Die Cracker können am Vortag hergestellt werden. Unverziert, vollständig ausgekühlt und luftdicht an einem kühlen, trockenen Ort aufbewahren. Vor dem Servieren auf Knusprigkeit prüfen. Alternative Käsesorten: Auch alter Bergkäse oder eine Mischung aus Parmesan und Bergkäse ist möglich. Die Backeigenschaften können sich verändern. Wichtig: Die Grabsteine erst unmittelbar vor dem Servieren aufstellen, damit sie keine Feuchtigkeit aus dem Tatar oder den eingelegten Zwiebeln aufnehmen.",
-    "image": ""
+    "image": "images/symbol-halloween-grabsteine-aus-parmesan-knusprige-kaesecracker.jpg",
+    "id": "halloween-grabsteine-aus-parmesan-knusprige-kaesecracker",
+    "group": "Salate & Beilagen",
+    "image_kind": "ki-symbolfoto"
   },
   {
     "title": "Helmuts Gulasch",
@@ -768,7 +819,10 @@
       "Je öfter aufgewärmt wird, desto kräftiger wird die Farbe des Gulasch"
     ],
     "notes": "Die Farbe des gerösteten Zwiebels hat nicht wirklich Einfluss auf die Farbe des Endproduktes, die entsteht durch das mehrmalige einkochen der Zwiebel-Fleischmischung Das Fleisch soll nicht gekocht werden, sondern gedünstet. Wenn man nicht soviel Zeit hat, kann man den gerösteten Zwiebel mit dem Zauberstab kurz pürieren, dann muss man aber öfters umrühren und etwas mehr Flüssigkeit aufgiessen, damit nichts anbrennt. Manche rösten noch Paprikapulver in Fett an und geben das dann am Ende dazu , um eine dunklere Farbe zu erreichen. Ich glaube aber dass das nicht viel bringt.",
-    "image": ""
+    "image": "images/symbol-helmuts-gulasch.jpg",
+    "id": "helmuts-gulasch",
+    "group": "Hauptgerichte",
+    "image_kind": "ki-symbolfoto"
   },
   {
     "title": "Karottenlachs",
@@ -793,7 +847,10 @@
       "Mit den Zutaten vermengen und ziehen lassen"
     ],
     "notes": "",
-    "image": ""
+    "image": "images/symbol-karottenlachs.jpg",
+    "id": "karottenlachs",
+    "group": "Frühstück, Jause & Snacks",
+    "image_kind": "ki-symbolfoto"
   },
   {
     "title": "Kohlrabigemüse",
@@ -821,7 +878,9 @@
     ],
     "notes": "mit gekochten Erdäpfeln servieren",
     "image": "images/46ca49df-f413-436e-913a-44ea00c68e98_0.jpg",
-    "review_note": "Die Zubereitung ist noch unvollständig: Die Schritte für die Sauce fehlen."
+    "review_note": "Die Zubereitung ist noch unvollständig: Die Schritte für die Sauce fehlen.",
+    "id": "kohlrabigemuese",
+    "group": "Hauptgerichte"
   },
   {
     "title": "Koreanischer Gurken-Apfelsalat",
@@ -854,7 +913,9 @@
       "Am besten schmeckt er nach einem Tag, gekühlt ist der Salat bis zu 3 Tagen haltbar."
     ],
     "notes": "1. Koreanisches Essen wird immer mit einer Reihe von “Side Dishes” serviert. Dies oft mit Reis oder nur alleine – aber immer zur Abrundung des Hauptgerichtes. 2. Um den Appetit zu entfachen sind diese kleinen Zwischengerichte frisch, oft etwas süß und knackig.",
-    "image": "images/07b6e8f8-2f44-4839-84df-7ac281843985_0.jpg"
+    "image": "images/07b6e8f8-2f44-4839-84df-7ac281843985_0.jpg",
+    "id": "koreanischer-gurken-apfelsalat",
+    "group": "Salate & Beilagen"
   },
   {
     "title": "Köttbullar",
@@ -895,7 +956,9 @@
       "8. Mit Sojasoße und Pfeffer abschmecken. Fleischbällchen zurück in die Pfanne geben, in der Soße schwenken und mit Preiselbeermarmelade und Kartoffelpüree servieren."
     ],
     "notes": "",
-    "image": "images/578a8350-3c08-45b1-a703-8aeb831f4dfc_0.jpg"
+    "image": "images/578a8350-3c08-45b1-a703-8aeb831f4dfc_0.jpg",
+    "id": "koettbullar",
+    "group": "Hauptgerichte"
   },
   {
     "title": "Krautwickel nach Gerer",
@@ -948,7 +1011,9 @@
       "Das übrig bleibende Kraut kann man fein schneiden und beim Dünsten auf das Tomaten/Speck-Gemisch legen."
     ],
     "notes": "„Hausmannskost\" als amuse-gueule ist immer wieder eine nette Überraschung. Allerdings braucht sie den gewissen Pfiff. Understatement tut ja nur dann seine Wirkung, wenn sich hinter der Bescheidenheit eine gewisse Größe ahnen läßt. Also wenn schon Krautwickel, dann die endgültigen.",
-    "image": "images/f8a05ef8-9531-471a-8a9a-af980dbbe54a_0.jpg"
+    "image": "images/f8a05ef8-9531-471a-8a9a-af980dbbe54a_0.jpg",
+    "id": "krautwickel-nach-gerer",
+    "group": "Hauptgerichte"
   },
   {
     "title": "Lachs mit Frischkäse Creme im Glas - Helmut Version",
@@ -984,7 +1049,9 @@
       "7. Jetzt noch mit einem kleinen Lachs-Stückchen und Dill verzieren. Bis zum Servieren in den Kühlschrank stellen, das kann ohne weiteres mehrere Stunden sein. Ich wünsche Dir einen guten Appetit."
     ],
     "notes": "",
-    "image": "images/2081de81-2f2a-47bd-a06c-6557da037764_0.jpg"
+    "image": "images/2081de81-2f2a-47bd-a06c-6557da037764_0.jpg",
+    "id": "lachs-mit-frischkaese-creme-im-glas-helmut-version",
+    "group": "Vorspeisen & Häppchen"
   },
   {
     "title": "Lemon Posset (Zitronencreme)",
@@ -1020,8 +1087,11 @@
       "Direkt vor dem Servieren nach Belieben mit frischen Beeren, Zitronenzeste und Shortbread garnieren."
     ],
     "notes": "Warum wird Lemon Posset fest? Die Zitronensäure verändert die Eiweißstruktur des Obers. Dadurch dickt die Mischung beim Abkühlen an – ganz ohne Ei, Stärke oder Gelatine. Wichtig: Die Menge des Zitronensafts nicht wesentlich reduzieren. Die Säure ist nicht nur für den Geschmack, sondern auch für die Konsistenz verantwortlich. Besonders hübsche Variante: Das Posset kann in ausgehöhlten Zitronenhälften serviert werden. Dafür möglichst große Bio-Zitronen verwenden, längs halbieren, Fruchtfleisch vorsichtig entfernen und die Schalen beim Befüllen stabil in eine kleine Form setzen. Fruchtige Variante: Vor dem Einfüllen etwas Himbeer- oder Brombeerpüree auf den Boden der Gläser geben. Die säuerlichen Früchte passen besonders gut zur süßen Zitronencreme.",
-    "image": "",
-    "review_note": "Die Zitronensaftmenge ist noch zu klären: In der Zutatenliste stehen 90 ml, in der Zubereitung 75 ml."
+    "image": "images/symbol-lemon-posset-zitronencreme.jpg",
+    "review_note": "Die Zitronensaftmenge ist noch zu klären: In der Zutatenliste stehen 90 ml, in der Zubereitung 75 ml.",
+    "id": "lemon-posset-zitronencreme",
+    "group": "Desserts & Süßes",
+    "image_kind": "ki-symbolfoto"
   },
   {
     "title": "Libanesische Knoblauch Sauce (Toum) Aioli",
@@ -1049,7 +1119,9 @@
       "6. Am nächsten Tag das Papiertuch durch einen luftdichten Deckel ersetzen und bis zu 3 Monate im Kühlschrank aufbewahren."
     ],
     "notes": "",
-    "image": "images/c34045a9-319e-4312-ac2d-e5c14fd29207_0.jpg"
+    "image": "images/c34045a9-319e-4312-ac2d-e5c14fd29207_0.jpg",
+    "id": "libanesische-knoblauch-sauce-toum-aioli",
+    "group": "Saucen, Dips & Aufstriche"
   },
   {
     "title": "Majo",
@@ -1074,7 +1146,10 @@
       "Öl langsam tröpfchenweise einmixen, bis die gewünschte Konsistenz erreicht ist."
     ],
     "notes": "",
-    "image": ""
+    "image": "images/symbol-majo.jpg",
+    "id": "majo",
+    "group": "Saucen, Dips & Aufstriche",
+    "image_kind": "ki-symbolfoto"
   },
   {
     "title": "Muscheln Buzara",
@@ -1105,7 +1180,9 @@
       "3. Die Muscheln zugeben, Topf zudecken, Muscheln kochen bis sie geöffnet sind (dauert ca. 4 Minuten). Die Petersilie fein hacken und untermischen."
     ],
     "notes": "",
-    "image": "images/626394ac-7f18-44ba-9258-dd26e118a805_0.jpg"
+    "image": "images/626394ac-7f18-44ba-9258-dd26e118a805_0.jpg",
+    "id": "muscheln-buzara",
+    "group": "Hauptgerichte"
   },
   {
     "title": "Original französische Zwiebelsuppe",
@@ -1138,7 +1215,9 @@
       "4. Original französische Zwiebelsuppe in 4 feuerfeste Suppentassen geben. Jeweils 2 Scheiben Baguette aufsetzen und den Gruyère darüber verteilen. Im vorgeheizten Backofen 5-10 Minuten überbacken, bis der Gruyère zerschmolzen ist, dann sofort servieren."
     ],
     "notes": "",
-    "image": "images/acb41474-4c80-4ea9-a2b1-aafc7039aeb6_0.jpg"
+    "image": "images/acb41474-4c80-4ea9-a2b1-aafc7039aeb6_0.jpg",
+    "id": "original-franzoesische-zwiebelsuppe",
+    "group": "Suppen"
   },
   {
     "title": "Pastéis de Belém",
@@ -1170,8 +1249,11 @@
       "Die Eigelbe in den noch heißen Pudding einrühren. Die heiße Masse in die Blätterteigförmchen einfüllen. Die Pasteis de Nata im vorgeheizten Ofen ca.12-14 Min. goldgelb backen, die Oberfläche darf sich bräunlich färben. Die lauwarmen Pasteis de Nata mit etwas Zimt und Puderzucker bestreuen und servieren."
     ],
     "notes": "",
-    "image": "",
-    "review_note": "In der Zubereitung wird Mehl erwähnt; die Angabe dazu fehlt in der Zutatenliste."
+    "image": "images/symbol-pasteis-de-belem.jpg",
+    "review_note": "In der Zubereitung wird Mehl erwähnt; die Angabe dazu fehlt in der Zutatenliste.",
+    "id": "pasteis-de-belem",
+    "group": "Desserts & Süßes",
+    "image_kind": "ki-symbolfoto"
   },
   {
     "title": "Perfektes Popcorn - salzig",
@@ -1197,7 +1279,9 @@
       "4. Nun schnell in eine andere Schüssel und lüften lassen. Das Lüften sorgt dafür, dass Flüssigkeit verdampft. Macht man das nicht, wird das Popcorn matschig."
     ],
     "notes": "",
-    "image": "images/20fc2f58-9db2-42f6-b7a7-5b9c335332ba_0.jpg"
+    "image": "images/20fc2f58-9db2-42f6-b7a7-5b9c335332ba_0.jpg",
+    "id": "perfektes-popcorn-salzig",
+    "group": "Frühstück, Jause & Snacks"
   },
   {
     "title": "Petersilkartoffel",
@@ -1221,7 +1305,10 @@
       "Petersilie dazugeben"
     ],
     "notes": "",
-    "image": ""
+    "image": "images/symbol-petersilkartoffel.jpg",
+    "id": "petersilkartoffel",
+    "group": "Salate & Beilagen",
+    "image_kind": "ki-symbolfoto"
   },
   {
     "title": "Pikante Brot-Stanitzel mit drei Füllungen",
@@ -1268,7 +1355,10 @@
       "Die Stanitzel können am Vortag gebacken werden. Vor dem Füllen kurz bei 160 °C aufknuspern und wieder abkühlen lassen. Feuchte Zutaten gut abtropfen lassen und erst unmittelbar vor dem Servieren einfüllen."
     ],
     "notes": "",
-    "image": ""
+    "image": "images/symbol-pikante-brot-stanitzel-mit-drei-fuellungen.jpg",
+    "id": "pikante-brot-stanitzel-mit-drei-fuellungen",
+    "group": "Vorspeisen & Häppchen",
+    "image_kind": "ki-symbolfoto"
   },
   {
     "title": "Prilliantes Frozen Joghurt",
@@ -1300,7 +1390,10 @@
       "In der Eismaschine fertigstellen"
     ],
     "notes": "",
-    "image": ""
+    "image": "images/symbol-prilliantes-frozen-joghurt.jpg",
+    "id": "prilliantes-frozen-joghurt",
+    "group": "Desserts & Süßes",
+    "image_kind": "ki-symbolfoto"
   },
   {
     "title": "Prilliantes Reiswaffel-Tatar",
@@ -1360,7 +1453,10 @@
       "Mit frisch geröstetem Weißbrot oder Brioche servieren."
     ],
     "notes": "",
-    "image": ""
+    "image": "images/symbol-prilliantes-reiswaffel-tatar.jpg",
+    "id": "prilliantes-reiswaffel-tatar",
+    "group": "Vorspeisen & Häppchen",
+    "image_kind": "ki-symbolfoto"
   },
   {
     "title": "Rotweinlikör",
@@ -1389,7 +1485,9 @@
       "4. In vorbereitete, sterilisierte Flaschen füllen."
     ],
     "notes": "",
-    "image": "images/813fdf6a-9fdf-45ec-896a-1c2486f70bef_0.jpg"
+    "image": "images/813fdf6a-9fdf-45ec-896a-1c2486f70bef_0.jpg",
+    "id": "rotweinlikoer",
+    "group": "Getränke"
   },
   {
     "title": "Saiblingsfilet",
@@ -1404,8 +1502,11 @@
     "ingredients": [],
     "directions": [],
     "notes": "",
-    "image": "",
-    "review_note": "Zutaten und Zubereitung fehlen noch."
+    "image": "images/symbol-saiblingsfilet.jpg",
+    "review_note": "Zutaten und Zubereitung fehlen noch.",
+    "id": "saiblingsfilet",
+    "group": "Hauptgerichte",
+    "image_kind": "ki-symbolfoto"
   },
   {
     "title": "Schneewittchenschnitte",
@@ -1431,7 +1532,9 @@
     ],
     "notes": "",
     "image": "images/65201b1d-d64c-4c23-973d-a9a96f8f45ce_0.jpg",
-    "review_note": "Die Zutatenliste fehlt noch."
+    "review_note": "Die Zutatenliste fehlt noch.",
+    "id": "schneewittchenschnitte",
+    "group": "Desserts & Süßes"
   },
   {
     "title": "Senfgurken",
@@ -1469,7 +1572,10 @@
       "Mindestens 2 Tage lagern."
     ],
     "notes": "",
-    "image": ""
+    "image": "images/symbol-senfgurken.jpg",
+    "id": "senfgurken",
+    "group": "Eingelegtes & Vorrat",
+    "image_kind": "ki-symbolfoto"
   },
   {
     "title": "Senfgurken Variante",
@@ -1506,7 +1612,9 @@
       "6. Mit welchem Rezept oder welchen Gewürzen du deine Gurkenernte einmachst, bleibt letzten Endes dir überlassen. Weitere Zutaten, um Senfgurken, aber auch Essiggurken oder Salzgurken einmal etwas anders als gewohnt zuzubereiten, sind zum Beispiel Ingwer, Chili, Kreuzkümmel, Nelken, Kardamom oder Schwarzkümmel."
     ],
     "notes": "",
-    "image": "images/eea12e50-a8f1-42a7-9a7a-738e4d4bf71d_0.jpg"
+    "image": "images/eea12e50-a8f1-42a7-9a7a-738e4d4bf71d_0.jpg",
+    "id": "senfgurken-variante",
+    "group": "Eingelegtes & Vorrat"
   },
   {
     "title": "Senfkaviar - köstlich-einfach-selber machen",
@@ -1532,7 +1640,9 @@
       "4. Portionsangabe kann natürlich beliebig vervielfacht werden, denn diese köstliche Beilage zu Käse, Gemüse, Fisch- und Fleischspeisen, etc. wird in der Grundrezeptangabe nicht lange vorrätig sein!"
     ],
     "notes": "",
-    "image": "images/3bf9e953-81ff-4999-9328-843cce76c312_0.jpg"
+    "image": "images/3bf9e953-81ff-4999-9328-843cce76c312_0.jpg",
+    "id": "senfkaviar-koestlich-einfach-selber-machen",
+    "group": "Saucen, Dips & Aufstriche"
   },
   {
     "title": "Senfkaviar von Helmut",
@@ -1567,7 +1677,10 @@
       "Abgeseihte Senfkörner in ein Schraubglas mit dem Honig geben und Marinade darüberseihen. Durchschütteln und über Nacht stehen lassen, je länger desto besser"
     ],
     "notes": "",
-    "image": ""
+    "image": "images/symbol-senfkaviar-von-helmut.jpg",
+    "id": "senfkaviar-von-helmut",
+    "group": "Saucen, Dips & Aufstriche",
+    "image_kind": "ki-symbolfoto"
   },
   {
     "title": "Shrimpscocktail",
@@ -1594,7 +1707,10 @@
       "alles gut vermengen und in Cocktailgläsern anrichten"
     ],
     "notes": "",
-    "image": ""
+    "image": "images/symbol-shrimpscocktail.jpg",
+    "id": "shrimpscocktail",
+    "group": "Vorspeisen & Häppchen",
+    "image_kind": "ki-symbolfoto"
   },
   {
     "title": "Spargel - Erdbeer - Salat",
@@ -1624,7 +1740,9 @@
       "4. Zum Schluss den Salat auf Tellern anrichten, mit dem Dressing beträufeln und mit ein wenig zerbröselten Feta garnieren."
     ],
     "notes": "",
-    "image": "images/887fb654-33d9-457d-81fd-65b9e171e4be_0.jpg"
+    "image": "images/887fb654-33d9-457d-81fd-65b9e171e4be_0.jpg",
+    "id": "spargel-erdbeer-salat",
+    "group": "Salate & Beilagen"
   },
   {
     "title": "Speck-Zwiebelmarmelade",
@@ -1652,7 +1770,10 @@
       "Jetzt schäle ich die roten Zwiebel und schneide sie ebenfalls würfelig. Dann brate ich sie im Baconfett glasig an, karamellisiere sie mit dem braunen Zucker und dann dürfen auch schon alle restlichen Zutaten in die Pfanne. Ich koche alles so lange ein, bis eine marmeladeartige Konsistenz entsteht. Wenn die Marmelade dann sirupartig eingekocht ist, mische ich die Baconwürfel darunter. Fertig!"
     ],
     "notes": "",
-    "image": ""
+    "image": "images/symbol-speck-zwiebelmarmelade.jpg",
+    "id": "speck-zwiebelmarmelade",
+    "group": "Saucen, Dips & Aufstriche",
+    "image_kind": "ki-symbolfoto"
   },
   {
     "title": "Tomaten Tatar",
@@ -1703,7 +1824,9 @@
       "Das Tomaten-Tatar anrichten, mit Basilikum garnieren und mit frischem, hellen Brot servieren."
     ],
     "notes": "Essenziell für mein Tomaten-Tatar: Die Art, auf die man die Tomaten enthäutet und entwässert. Das sorgt für ein wesentlich intensiveres Aroma. Ein kleiner, aber feiner Tipp vorweg: Das aufgefangene Tomatenwasser nicht wegwerfen! Es ist pures Gold für die Zubereitung weiterer Gerichte.",
-    "image": "images/4d8768fd-9adf-47f6-8cf5-45f5e8429395_0.jpg"
+    "image": "images/4d8768fd-9adf-47f6-8cf5-45f5e8429395_0.jpg",
+    "id": "tomaten-tatar",
+    "group": "Vorspeisen & Häppchen"
   },
   {
     "title": "Veganer Karotten-Lachs",
@@ -1736,7 +1859,9 @@
       "7. Nach Belieben servieren, z.B. auf leckeren selbstgemachten Bagels mit veganem Frischkäse oder Cashew-Ricotta, frischem Dill und einem Spritzer Zitronensaft."
     ],
     "notes": "",
-    "image": "images/b457d716-e05d-49c4-8f0d-8a5de92eb7ef_0.jpg"
+    "image": "images/b457d716-e05d-49c4-8f0d-8a5de92eb7ef_0.jpg",
+    "id": "veganer-karotten-lachs",
+    "group": "Frühstück, Jause & Snacks"
   },
   {
     "title": "Wiener Rotkraut",
@@ -1761,7 +1886,9 @@
       "Pikant schmeckt Rotkraut mit glasierten Kastanien; es eignet sich vorzüglich als Beilage zu Gans, Ente, Wildgeflügel, faschiertem Braten oder Schweinskoteletts."
     ],
     "notes": "",
-    "image": "images/0a1f4954-55fa-4279-a542-9d5afc86809d_0.jpg"
+    "image": "images/0a1f4954-55fa-4279-a542-9d5afc86809d_0.jpg",
+    "id": "wiener-rotkraut",
+    "group": "Salate & Beilagen"
   },
   {
     "title": "Zucchini mit Ei",
@@ -1796,7 +1923,270 @@
       "Die Eier sollen noch ganz weich sein, gerade das Eiklar soll gestockt sein"
     ],
     "notes": "",
-    "image": "",
-    "review_note": "Die Eier fehlen noch in der Zutatenliste."
+    "image": "images/symbol-zucchini-mit-ei.jpg",
+    "review_note": "Die Eier fehlen noch in der Zutatenliste.",
+    "id": "zucchini-mit-ei",
+    "group": "Hauptgerichte",
+    "image_kind": "ki-symbolfoto"
+  },
+  {
+    "id": "klassisches-koreanisches-chinakohl-kimchi-baechu-kimchi",
+    "title": "Klassisches koreanisches Chinakohl-Kimchi (Baechu-Kimchi)",
+    "collections": [
+      "Fermentierung"
+    ],
+    "course": "Beilage",
+    "categories": [
+      "Fermentieren",
+      "Kimchi",
+      "Korea",
+      "Gemüse"
+    ],
+    "group": "Fermentierung",
+    "yield_": "1 Ansatz für den 2-Liter-Gärtopf",
+    "description": "Würzig, pikant, leicht säuerlich.",
+    "prep_time": "45 Minuten",
+    "salt_time": "3–6 Stunden",
+    "fermentation_time": "ca. 1–2 Tage bei 20 °C",
+    "ingredients": [
+      "800 g Chinakohl",
+      "150 g weißer Rettich",
+      "2–3 Frühlingszwiebeln",
+      "1 l Wasser",
+      "2 EL grobes Meersalz für das Salzbad",
+      "4 EL grobes Meersalz zum Einsalzen",
+      "30 g Gochugaru-Pulver",
+      "2 Knoblauchzehen",
+      "5 g Ingwer",
+      "1½ TL Klebreismehl",
+      "30 ml Wasser für die Paste",
+      "½ TL Fischsauce"
+    ],
+    "directions": [
+      "Kohl waschen, Strunk entfernen und in etwa 4 cm große Stücke schneiden.",
+      "Salzbad aus 1 l Wasser und 2 EL Salz herstellen, Kohl darin kurz tauchen und abtropfen lassen.",
+      "Mit 4 EL Salz vermischen. 3–6 Stunden ziehen lassen. Anschließend dreimal mit kaltem Wasser abspülen und 30 Minuten abtropfen lassen.",
+      "Klebreismehl mit 30 ml Wasser kurz aufkochen und abkühlen lassen.",
+      "Knoblauch und Ingwer fein hacken, mit Reispaste, Gochugaru und Fischsauce vermengen.",
+      "Rettich stifteln, Frühlingszwiebeln schneiden und mit Kohl und Paste vermischen.",
+      "In den sauberen Gärtopf drücken, etwa bis zu ⅔ der Höhe. Mit Gärgewichten unter eigener Flüssigkeit halten. Deckel aufsetzen und Wasserrinne füllen.",
+      "Bei ungefähr 20 °C gären lassen. Täglich den pH prüfen; erst bei pH ≤ 4,6 essen, ideal etwa 4,2. Bei erreichtem pH in saubere Gläser umfüllen und kühl stellen."
+    ],
+    "notes": "Gochugaru-Menge je nach Schärfe anpassen, nicht die Salzmenge.\n\nImmer etwas Platz für Gärgase lassen. Falls der Ansatz zu groß ist, den Rest separat fermentieren.\n\nIm Kühlschrank lagern, bevorzugt innerhalb von 2 Wochen verbrauchen.\n\nBei Schimmel, fauligem Geruch oder ausbleibender Ansäuerung entsorgen.\n\nDie Mengen wurden für einen 2-Liter-Gärtopf angepasst. Eigene Varianten sind nicht separat laborgeprüft.",
+    "image": "images/symbol-klassisches-koreanisches-chinakohl-kimchi-baechu-kimchi.jpg",
+    "image_kind": "ki-symbolfoto",
+    "review_note": "",
+    "source_url": "https://extension.colostate.edu/resource/understanding-and-making-kimchi/",
+    "notion_url": "https://app.notion.com/p/Prilliante-Fermentierrezepte-442a1a66706781b29e5ccd1c678d7173?pvs=25#442a1a66706781f39936f42e216e0346"
+  },
+  {
+    "id": "kkakdugi-koreanisches-rettich-kimchi",
+    "title": "Kkakdugi – Koreanisches Rettich-Kimchi",
+    "collections": [
+      "Fermentierung"
+    ],
+    "course": "Beilage",
+    "categories": [
+      "Fermentieren",
+      "Kimchi",
+      "Korea",
+      "Rettich"
+    ],
+    "group": "Fermentierung",
+    "yield_": "1 Ansatz für den 2-Liter-Gärtopf",
+    "description": "Knackiger, würzig-fermentierter Rettich.",
+    "prep_time": "20 Minuten",
+    "fermentation_time": "ab 1–2 Tagen bei 20 °C",
+    "ingredients": [
+      "900 g weißer Rettich oder koreanischer Mu",
+      "50 g Frühlingszwiebeln",
+      "10 g Knoblauch",
+      "5 g Ingwer",
+      "24 g Meersalz",
+      "25–30 g Gochugaru",
+      "15 g Zucker",
+      "20 ml Fischsauce"
+    ],
+    "directions": [
+      "Rettich waschen, schälen und in 2 cm große Würfel schneiden.",
+      "Mit Salz und Zucker vermengen und 45 Minuten stehen lassen.",
+      "Knoblauch, Ingwer und Frühlingszwiebeln fein schneiden.",
+      "Mit dem Gochugaru, der Fischsauce und den Rettichwürfeln samt ausgetretener Flüssigkeit mischen.",
+      "In den Gärtopf füllen, vorsichtig verdichten und beschweren. Die Flüssigkeit soll das Gemüse bedecken.",
+      "Deckel aufsetzen und Wasserrinne füllen.",
+      "Bei 20 °C fermentieren, pH täglich prüfen. Sobald pH ≤ 4,6 erreicht ist, in saubere Gläser füllen und im Kühlschrank aufbewahren."
+    ],
+    "notes": "Diese Gärtopf-Variante behält den salzigen Rettichsaft bei; das Salz entspricht etwa 2,5 % des Gemüsegewichts.\n\nFalls die Flüssigkeit nicht reicht, innerhalb der ersten Stunden mit 2,5%iger Salzlake ergänzen (25 g Salz pro Liter Wasser), ohne zu überfüllen.\n\nBei Schimmel, fauligem Geruch oder ausbleibender Ansäuerung entsorgen. Gekühlt innerhalb von 2 Wochen verbrauchen.\n\nDie Mengen wurden für einen 2-Liter-Gärtopf angepasst. Eigene Varianten sind nicht separat laborgeprüft.",
+    "image": "images/symbol-kkakdugi-koreanisches-rettich-kimchi.jpg",
+    "image_kind": "ki-symbolfoto",
+    "review_note": "",
+    "source_url": "https://www.maangchi.com/recipe/kkakdugi",
+    "notion_url": "https://app.notion.com/p/Prilliante-Fermentierrezepte-442a1a66706781b29e5ccd1c678d7173?pvs=25#442a1a66706781a58110eb008e31b630"
+  },
+  {
+    "id": "rotkraut-kimchi-a-la-chef-leo",
+    "title": "Rotkraut-Kimchi à la Chef Leo",
+    "collections": [
+      "Fermentierung"
+    ],
+    "course": "Beilage",
+    "categories": [
+      "Fermentieren",
+      "Rotkraut",
+      "Kimchi"
+    ],
+    "group": "Fermentierung",
+    "yield_": "1 Ansatz für den 2-Liter-Gärtopf",
+    "description": "Österreichisch-koreanische Fusion auf Sauerkrautbasis.",
+    "prep_time": "25 Minuten",
+    "fermentation_time": "ca. 7–14 Tage bei 20–22 °C",
+    "ingredients": [
+      "900 g Rotkraut, geputzt",
+      "22,5 g Meersalz",
+      "15 g Gochugaru",
+      "½ TL gemahlener Ingwer",
+      "Zum Servieren",
+      "½ säuerlicher Apfel",
+      "etwas geröstetes Sesamöl"
+    ],
+    "directions": [
+      "Rotkraut fein hobeln, mit dem Salz kräftig kneten und 15 Minuten ziehen lassen.",
+      "Gochugaru und Ingwer untermengen.",
+      "Portionsweise im Gärtopf mit dem Holzstampfer verdichten, bis der Krautsaft aufsteigt.",
+      "Gärgewichte einsetzen. Das Kraut muss vollständig mit Flüssigkeit bedeckt sein. Falls nötig, mit 2,5%iger Salzlake ergänzen.",
+      "Deckel schließen, Wasserrinne befüllen und bei 20–22 °C fermentieren.",
+      "Nach etwa 7 Tagen pH und Gäraktivität kontrollieren. Bei pH ≤ 4,6 und abgeklungener Gärung in saubere Gläser füllen und kalt stellen.",
+      "Vor dem Servieren mit fein geschnittenem Apfel und etwas Sesamöl verfeinern."
+    ],
+    "notes": "Eigene Kimchi-inspirierte Rotkrautvariante, keine traditionelle koreanische Rezeptur.\n\nPasst hervorragend zu Schweinsbraten, gebratenem Reis oder Beef Tatar.\n\nNur gekühlt lagern; nicht ungekühlt einkochen oder lagern.\n\nBei Schimmel, fauligem Geruch oder ausbleibender Ansäuerung entsorgen.\n\nDie Mengen wurden für einen 2-Liter-Gärtopf angepasst. Eigene Varianten sind nicht separat laborgeprüft.",
+    "image": "images/symbol-rotkraut-kimchi-a-la-chef-leo.jpg",
+    "image_kind": "ki-symbolfoto",
+    "review_note": "",
+    "source_url": "https://extension.colostate.edu/resource/understanding-and-making-sauerkraut/",
+    "notion_url": "https://app.notion.com/p/Prilliante-Fermentierrezepte-442a1a66706781b29e5ccd1c678d7173?pvs=25#442a1a667067816eba5fe887ed68d4b6"
+  },
+  {
+    "id": "sauerkraut-mit-kuemmel-und-wacholder",
+    "title": "Sauerkraut mit Kümmel und Wacholder",
+    "collections": [
+      "Fermentierung"
+    ],
+    "course": "Beilage",
+    "categories": [
+      "Fermentieren",
+      "Kraut",
+      "Hausmannskost"
+    ],
+    "group": "Fermentierung",
+    "yield_": "1 Ansatz für den 2-Liter-Gärtopf",
+    "description": "Klassisch milchsauer vergorenes Weißkraut.",
+    "prep_time": "25 Minuten",
+    "fermentation_time": "ca. 7–14 Tage bei 20–22 °C",
+    "ingredients": [
+      "900 g Weißkraut, geputzt",
+      "22,5 g Meersalz",
+      "½ TL Kümmel",
+      "3 Wacholderbeeren, angedrückt"
+    ],
+    "directions": [
+      "Äußere Krautblätter und Strunk entfernen. Kraut waschen und fein hobeln.",
+      "Salz hinzufügen, kräftig kneten und 15 Minuten ziehen lassen.",
+      "Kümmel und Wacholder untermengen.",
+      "Kraut schichtweise mit dem Holzstampfer in den Gärtopf drücken, bis der Saft darübersteht.",
+      "Mit lebensmittelechten Gärgewichten beschweren. Falls nötig, mit 2,5%iger Salzlake ergänzen (25 g Salz pro Liter Wasser).",
+      "Deckel aufsetzen und Wasserrinne füllen.",
+      "Bei 20–22 °C fermentieren. Täglich Wasserrinne kontrollieren. Nach etwa 7 Tagen pH prüfen; erst bei pH ≤ 4,6 und abgeklungener Gärung umfüllen.",
+      "In sauberen Gläsern unter Lake im Kühlschrank lagern."
+    ],
+    "notes": "Das Salz beträgt 2,5 % des vorbereiteten Krautgewichts.\n\nDie Gewürze für ein neutrales Sauerkraut weglassen.\n\nKraut stets vollständig unter der Lake halten. Bei Schimmel, fauligem Geruch oder gestörter Ansäuerung entsorgen.\n\nDie Mengen wurden für einen 2-Liter-Gärtopf angepasst. Eigene Varianten sind nicht separat laborgeprüft.",
+    "image": "images/symbol-sauerkraut-mit-kuemmel-und-wacholder.jpg",
+    "image_kind": "ki-symbolfoto",
+    "review_note": "",
+    "source_url": "https://extension.colostate.edu/resource/understanding-and-making-sauerkraut/",
+    "notion_url": "https://app.notion.com/p/Prilliante-Fermentierrezepte-442a1a66706781b29e5ccd1c678d7173?pvs=25#442a1a6670678184930ecf91c08147d2"
+  },
+  {
+    "id": "fermentierte-karotten-mit-ingwer",
+    "title": "Fermentierte Karotten mit Ingwer",
+    "collections": [
+      "Fermentierung"
+    ],
+    "course": "Snack, Beilage",
+    "categories": [
+      "Fermentieren",
+      "Karotten",
+      "Gemüse"
+    ],
+    "group": "Fermentierung",
+    "yield_": "1 Ansatz für den 2-Liter-Gärtopf",
+    "description": "Knackige, würzig-säuerliche Gemüsesticks.",
+    "prep_time": "15 Minuten",
+    "fermentation_time": "etwa 3–4 Wochen bei 20–22 °C",
+    "ingredients": [
+      "650 g Karotten",
+      "10 g frischer Ingwer",
+      "½ TL Koriandersamen",
+      "750 ml Wasser, möglichst weich",
+      "22,5 g Meersalz"
+    ],
+    "directions": [
+      "Karotten gründlich waschen und in dicke Stifte schneiden.",
+      "Ingwer in feine Scheiben schneiden.",
+      "Karotten, Ingwer und Koriandersamen in den sauberen Gärtopf füllen.",
+      "Salz vollständig im Wasser auflösen.",
+      "Karotten mit der Salzlake bedecken und beschweren. Genügend Abstand zum Deckel lassen.",
+      "Deckel aufsetzen und Wasserrinne füllen.",
+      "Bei 20–22 °C dunkel fermentieren. Lake und pH regelmäßig prüfen.",
+      "Sobald pH ≤ 4,6 erreicht und die Gäraktivität abgeklungen ist, in saubere Gläser umfüllen und gekühlt aufbewahren."
+    ],
+    "notes": "3%ige Salzlake: 30 g Salz pro Liter Wasser. Falls mehr Lake nötig ist, dieselbe Konzentration verwenden.\n\nSehr gut als Beilage zu asiatischen Gerichten oder zu einer kalten Platte.\n\nBei Schimmel, schleimiger Konsistenz, fauligem Geruch oder ausbleibender Ansäuerung entsorgen.\n\nDie Mengen wurden für einen 2-Liter-Gärtopf angepasst. Eigene Varianten sind nicht separat laborgeprüft.",
+    "image": "images/symbol-fermentierte-karotten-mit-ingwer.jpg",
+    "image_kind": "ki-symbolfoto",
+    "review_note": "",
+    "source_url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fermentation",
+    "notion_url": "https://app.notion.com/p/Prilliante-Fermentierrezepte-442a1a66706781b29e5ccd1c678d7173?pvs=25#442a1a66706781568092d1a49c3e3ae9"
+  },
+  {
+    "id": "milchsauer-fermentierte-dill-salzgurken",
+    "title": "Milchsauer fermentierte Dill-Salzgurken",
+    "collections": [
+      "Fermentierung"
+    ],
+    "course": "Beilage",
+    "categories": [
+      "Fermentieren",
+      "Gurken",
+      "Eingelegtes"
+    ],
+    "group": "Fermentierung",
+    "yield_": "1 Ansatz für den 2-Liter-Gärtopf",
+    "description": "Knackige Einlegegurken mit Dille und Knoblauch.",
+    "prep_time": "15 Minuten",
+    "fermentation_time": "3–4 Wochen bei 21–24 °C",
+    "ingredients": [
+      "680 g kleine, feste Einlegegurken",
+      "2 kleine Dillblütenstände oder 2¼ TL Dillsamen",
+      "1 Knoblauchzehe",
+      "¾ TL Einlegegewürz",
+      "710 ml Wasser",
+      "3 gestrichene EL feines Einlegsalz (45 ml)",
+      "22,5 ml Essig mit 5 % Säure"
+    ],
+    "directions": [
+      "Gurken gründlich waschen. Am Blütenende eine dünne Scheibe abschneiden.",
+      "Die Hälfte der Dille und Gewürze unten in den sauberen Gärtopf geben.",
+      "Gurken dicht einlegen, übrige Gewürze hinzufügen.",
+      "Salz im Wasser und Essig vollständig auflösen.",
+      "Lake über die Gurken gießen und mit Gärgewichten beschweren. Alles muss vollständig bedeckt bleiben.",
+      "Deckel aufsetzen und Wasserrinne füllen.",
+      "Bei 21–24 °C 3–4 Wochen fermentieren. Regelmäßig die Lake und den pH kontrollieren.",
+      "Wenn die Gurken durchfermentiert sind, die Gärung abgeklungen und pH ≤ 4,6 ist, in Gläser umfüllen und im Kühlschrank unter Lake aufbewahren."
+    ],
+    "notes": "Die Mengen sind proportional aus einem geprüften Dillgurken-Rezept verkleinert. Salz- und Essiganteil nicht reduzieren.\n\nFalls die Lake nicht reicht, mehr in derselben Zusammensetzung ansetzen. Bei Bedarf weniger Gurken verwenden.\n\nBei Temperaturen über 26 °C können Gurken weich werden.\n\nBei Schimmel, weicher oder schleimiger Konsistenz bzw. fauligem Geruch entsorgen.\n\nDie Mengen wurden für einen 2-Liter-Gärtopf angepasst. Eigene Varianten sind nicht separat laborgeprüft.",
+    "image": "images/symbol-milchsauer-fermentierte-dill-salzgurken.jpg",
+    "image_kind": "ki-symbolfoto",
+    "review_note": "",
+    "source_url": "https://nchfp.uga.edu/how/can/how-do-i-ferment/dill-pickles/",
+    "notion_url": "https://app.notion.com/p/Prilliante-Fermentierrezepte-442a1a66706781b29e5ccd1c678d7173?pvs=25#442a1a66706781f1a2e7ea3159e044ea"
   }
 ]
