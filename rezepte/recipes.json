@@ -2287,5 +2287,347 @@
     "image_kind": "ki-symbolfoto",
     "source_url": "https://recipekeeperonline.com/recipe/xYKeRy0H8k61ZENUuf65nw",
     "trial_status": "Noch zuordnen"
+  },
+  {
+    "id": "sabine-bounty",
+    "title": "Bounty",
+    "collections": [
+      "Rezepte von Mama Sabine"
+    ],
+    "course": "Konfekt",
+    "categories": [
+      "Süßes",
+      "Schokolade",
+      "Familienrezept"
+    ],
+    "group": "Desserts & Süßes",
+    "description": "Handschriftliches Familienrezept für Kokoskonfekt mit Vollmilchschokolade.",
+    "ingredients": [
+      "2½ Tassen Kokosraspeln",
+      "1 T. Kondensmilch (vermutlich Tasse)",
+      "200 g Vollmilchschokolade"
+    ],
+    "directions": [
+      "Kokosraspeln und Kondensmilch mischen.",
+      "Rasten lassen (Dauer auf dem Zettel schwer lesbar, vermutlich 1 Tag).",
+      "Schokolade schmelzen und darübergeben."
+    ],
+    "notes": "Handschriftliches Familienrezept von Mama Sabine. Diese Abschrift bewahrt die überlieferten Angaben und kennzeichnet fehlende Details.\n\nDie Art der Kondensmilch, das Formen der Riegel und die genaue Rastdauer sind nicht eindeutig dokumentiert.",
+    "image": "images/symbol-sabine-bounty.jpg",
+    "image_kind": "ki-symbolfoto",
+    "review_note": "„1 T.“ bei Kondensmilch vermutlich eine Tasse. Rastdauer vermutlich ein Tag, Lesart prüfen; Kondensmilch-Art nicht angegeben.",
+    "trial_status": "Noch zuordnen"
+  },
+  {
+    "id": "sabine-mohnkekse",
+    "title": "Mohnkekse mit weißer Schokolade",
+    "collections": [
+      "Rezepte von Mama Sabine"
+    ],
+    "course": "Kekse",
+    "categories": [
+      "Süßes",
+      "Schokolade",
+      "Familienrezept"
+    ],
+    "group": "Desserts & Süßes",
+    "description": "Handschriftliches Familienrezept für Mohnkekse mit weißer Schokolade.",
+    "ingredients": [
+      "250 g weiche Butter",
+      "125 g Staubzucker",
+      "1 Vanille (Einheit nicht angegeben)",
+      "1 Ei",
+      "280 g glattes Mehl",
+      "200 g Mohn",
+      "Weiße Schokolade (im Titel genannt, Menge fehlt)"
+    ],
+    "directions": [
+      "Keine Zubereitung auf dem Originalzettel vermerkt."
+    ],
+    "notes": "Handschriftliches Familienrezept von Mama Sabine. Diese Abschrift bewahrt die überlieferten Angaben und kennzeichnet fehlende Details.\n\nNoch zu klären: Art und Menge der Vanille, gemahlener oder ganzer Mohn, Backtemperatur, Backzeit und Verwendung der weißen Schokolade.",
+    "image": "images/symbol-sabine-mohnkekse.jpg",
+    "image_kind": "ki-symbolfoto",
+    "review_note": "Original enthält Zutatenliste, keine Zubereitung oder Backdaten; „1 Vanille“ und Menge der weißen Schokolade präzisieren.",
+    "trial_status": "Noch zuordnen"
+  },
+  {
+    "id": "sabine-linzerstangerl",
+    "title": "Linzerstangerl",
+    "collections": [
+      "Rezepte von Mama Sabine"
+    ],
+    "course": "Kekse",
+    "categories": [
+      "Süßes",
+      "Schokolade",
+      "Familienrezept"
+    ],
+    "group": "Desserts & Süßes",
+    "description": "Traditionelles Familienrezept für Linzerstangerl mit Schokolade.",
+    "ingredients": [
+      "350 g Mehl",
+      "250 g Butter",
+      "100 g Staubzucker",
+      "1 Vanillezucker (Einheit nicht angegeben)",
+      "3 Eigelb",
+      "Zum Tunken:",
+      "200 g Schokolade",
+      "Butter (Menge nicht angegeben)"
+    ],
+    "directions": [
+      "Auf dem Zettel ist nur die Zutatenliste für den Teig vermerkt.",
+      "Schokolade mit Butter zum Tunken verwenden."
+    ],
+    "notes": "Handschriftliches Familienrezept von Mama Sabine. Diese Abschrift bewahrt die überlieferten Angaben und kennzeichnet fehlende Details.\n\nKeine weiteren Originalangaben zu Zubereitung, Backzeit oder Temperatur; Form und Dekoration auf Symbolfoto nur beispielhaft.",
+    "image": "images/symbol-sabine-linzerstangerl.jpg",
+    "image_kind": "ki-symbolfoto",
+    "review_note": "Backtemperatur, Backzeit, Formgebung und Butter für Schokoladenglasur fehlen.",
+    "trial_status": "Noch zuordnen"
+  },
+  {
+    "id": "sabine-helenenschnitten",
+    "title": "Helenenschnitten",
+    "collections": [
+      "Rezepte von Mama Sabine"
+    ],
+    "course": "Weihnachtsgebäck",
+    "categories": [
+      "Süßes",
+      "Schokolade",
+      "Familienrezept"
+    ],
+    "group": "Desserts & Süßes",
+    "description": "Handschriftliche Helenenschnitten mit Marzipanfüllung und Zimt-Rum-Glasur.",
+    "ingredients": [
+      "Teig:",
+      "200 g weiche Butter (Lesart des Fotos, bitte prüfen)",
+      "3 Eier",
+      "3 Eigelb",
+      "220 g Puderzucker",
+      "550 g Mehl",
+      "150 g gemahlene Mandeln",
+      "150 g Schokoladenraspeln",
+      "3 Pkg. Vanillezucker",
+      "Fülle:",
+      "300 g Marzipan",
+      "3 Eiweiß",
+      "Glasur:",
+      "250 g Puderzucker",
+      "1 TL Zimt",
+      "3 EL Rum",
+      "3 EL Wasser"
+    ],
+    "directions": [
+      "Teig kneten und 2–3 Stunden kühlen.",
+      "Marzipan und Eiweiß mit dem Pürierstab mixen.",
+      "Für die Glasur sind die Zutaten oben notiert; weitere Angaben fehlen."
+    ],
+    "notes": "Handschriftliches Familienrezept von Mama Sabine. Diese Abschrift bewahrt die überlieferten Angaben und kennzeichnet fehlende Details.\n\nZuordnung: Die drei Eiweiß der Fülle passen zu den drei zusätzlichen Eigelben im Teig. Übereinstimmende Vergleichsrezepte bestätigen Marzipan-Eiweiß-Fülle und Rum-Zimt-Glasur. Die beiden Teigplatten werden bei vergleichbaren Rezepten getrennt ausgerollt, mit Marzipan gefüllt, zusammengebacken und glasiert. Das ist eine Ergänzung zur Orientierung, keine überlieferte Anweisung von Mama Sabine. Backdaten noch prüfen.",
+    "image": "images/symbol-sabine-helenenschnitten.jpg",
+    "image_kind": "ki-symbolfoto",
+    "review_note": "Füllungs- und Glasurzettel mit hoher Wahrscheinlichkeit zugeordnet. Lesart Butter 200 g prüfen; Backzeit und Temperatur fehlen.",
+    "trial_status": "Noch zuordnen"
+  },
+  {
+    "id": "sabine-flammkuchen-lachs",
+    "title": "Flammkuchen mit Lachs und Rucola",
+    "collections": [
+      "Rezepte von Mama Sabine"
+    ],
+    "course": "Hauptgericht",
+    "categories": [
+      "Fisch",
+      "Käse",
+      "Familienrezept"
+    ],
+    "group": "Hauptgerichte",
+    "description": "Flammkuchen mit Lachs, Rucola und Mozzarella.",
+    "ingredients": [
+      "Teig:",
+      "10 g frische Germ",
+      "350 g Mehl",
+      "2 EL Öl",
+      "Salz",
+      "Belag:",
+      "200 g Crème fraîche",
+      "2 Eidotter",
+      "Salz, Pfeffer",
+      "Champignons (in Klammern; optional)",
+      "200 g Lachs in Scheiben",
+      "150 g geriebener Mozzarella",
+      "Rucola"
+    ],
+    "directions": [
+      "Keine Zubereitung auf dem Originalzettel vermerkt."
+    ],
+    "notes": "Handschriftliches Familienrezept von Mama Sabine. Diese Abschrift bewahrt die überlieferten Angaben und kennzeichnet fehlende Details.\n\nDie Wassermenge für den Teig, Gar- und Backzeiten sind nicht angegeben. Champignons sind auf dem Original in Klammern gesetzt.",
+    "image": "images/symbol-sabine-flammkuchen-lachs.jpg",
+    "image_kind": "ki-symbolfoto",
+    "review_note": "Wassermenge für den Germteig, Mengen für Salz, Champignons und Rucola sowie Backdaten fehlen.",
+    "trial_status": "Noch zuordnen"
+  },
+  {
+    "id": "sabine-schweinsroulade",
+    "title": "Schweinsroulade mit Kräuter-Paprika-Füllung",
+    "collections": [
+      "Rezepte von Mama Sabine"
+    ],
+    "course": "Hauptgericht",
+    "categories": [
+      "Schweinefleisch",
+      "Gemüse",
+      "Kräuter",
+      "Familienrezept"
+    ],
+    "group": "Hauptgerichte",
+    "description": "Überlieferte Kräuter-Paprika-Füllung für Schweinsrouladen.",
+    "ingredients": [
+      "Fülle:",
+      "1 große rote Paprika",
+      "200 g Zucchini",
+      "1 Zwiebel",
+      "2 Knoblauchzehen",
+      "2 EL Butter",
+      "3 Handvoll gemischte Kräuter",
+      "1 Ei",
+      "2–3 EL Brösel",
+      "Salz, Pfeffer"
+    ],
+    "directions": [
+      "Schweinsroulade mit der vorbereiteten Fülle wie eine Roulade füllen (Original: „wie Roulade füllen“). Weitere Zubereitungsschritte fehlen."
+    ],
+    "notes": "Handschriftliches Familienrezept von Mama Sabine. Diese Abschrift bewahrt die überlieferten Angaben und kennzeichnet fehlende Details.\n\nFleischmenge und Garverfahren wurden nicht notiert. Das Rezept bewahrt die überlieferte Fülle; weitere Angaben müssen noch ergänzt werden.",
+    "image": "images/symbol-sabine-schweinsroulade.jpg",
+    "image_kind": "ki-symbolfoto",
+    "review_note": "Nur Füllung überliefert; Fleischmenge, Zuschnitt, Garverfahren und Garzeit fehlen.",
+    "trial_status": "Noch zuordnen"
+  },
+  {
+    "id": "sabine-spinatlasagne",
+    "title": "Spinat-Lasagne",
+    "collections": [
+      "Rezepte von Mama Sabine"
+    ],
+    "course": "Hauptgericht",
+    "categories": [
+      "Gemüse",
+      "Käse",
+      "Vegetarisch",
+      "Familienrezept"
+    ],
+    "group": "Hauptgerichte",
+    "description": "Spinatlasagne mit Gemüse und Weißwein-Milch-Sauce.",
+    "ingredients": [
+      "Gemüseschicht:",
+      "500 g frischer Babyspinat",
+      "Salz",
+      "4 Tomaten",
+      "1 kleine Stange Lauch",
+      "2–3 Handvoll Petersilie",
+      "3 Knoblauchzehen",
+      "3 EL Olivenöl",
+      "Pfeffer",
+      "1 Prise geriebene Muskatnuss",
+      "Sauce:",
+      "4 EL Butter",
+      "4 EL Mehl",
+      "150 ml Weißwein",
+      "500 ml Milch",
+      "350 ml Gemüsesuppe",
+      "Salz, Pfeffer, Muskatnuss",
+      "Außerdem:",
+      "Lasagneblätter (Menge nicht angegeben)",
+      "Gewürfelter Mozzarella (Menge nicht angegeben)"
+    ],
+    "directions": [
+      "Keine Zubereitung auf dem Originalzettel vermerkt; Zutaten für Gemüseschicht und Sauce sind getrennt aufgeführt."
+    ],
+    "notes": "Handschriftliches Familienrezept von Mama Sabine. Diese Abschrift bewahrt die überlieferten Angaben und kennzeichnet fehlende Details.\n\nDie Mengen für Lasagneblätter und Mozzarella sowie die Backzeit und -temperatur fehlen im Original.",
+    "image": "images/symbol-sabine-spinatlasagne.jpg",
+    "image_kind": "ki-symbolfoto",
+    "review_note": "Menge von Lasagneblättern und Mozzarella, Zubereitung und Backdaten fehlen.",
+    "trial_status": "Noch zuordnen"
+  },
+  {
+    "id": "sabine-brennnesselpesto-brot",
+    "title": "Brennnessel-Pesto-Brot",
+    "collections": [
+      "Rezepte von Mama Sabine"
+    ],
+    "course": "Brot",
+    "categories": [
+      "Kräuter",
+      "Vegetarisch",
+      "Familienrezept"
+    ],
+    "group": "Frühstück, Jause & Snacks",
+    "description": "Germteigbrot mit Brennnessel-Pinienkern-Pesto.",
+    "cook_time": "bis zu 30 Minuten",
+    "ingredients": [
+      "Teig:",
+      "½ Würfel Germ",
+      "1½ TL Salz",
+      "350 g Mehl (Type 550)",
+      "Pesto:",
+      "100 g junge Brennnesselspitzen",
+      "40 g Pinienkerne",
+      "30 g frisch geriebener Parmesan",
+      "30 ml Olivenöl",
+      "Mehl zum Ausarbeiten, Backpapier"
+    ],
+    "directions": [
+      "Germteig vorbereiten und 1 Stunde gehen lassen.",
+      "Auf bemehlter Fläche zu einem Rechteck ausziehen, mit Pesto bestreichen und den Teig darüber einschlagen oder einrollen.",
+      "Teigrolle auf ein Backblech legen, mit feuchtem Küchentuch bedecken und weitere 30 Minuten gehen lassen.",
+      "Backofen auf 250 °C vorheizen.",
+      "Teigrolle auf der Oberseite mit scharfem Messer mehrmals schräg einschneiden.",
+      "Im Ofen bis zu 30 Minuten backen."
+    ],
+    "notes": "Handschriftliches Familienrezept von Mama Sabine. Diese Abschrift bewahrt die überlieferten Angaben und kennzeichnet fehlende Details.\n\nDie Fortsetzung auf dem Blatt mit dem Karotten-Walnuss-Brot gehört eindeutig zu diesem Rezept. Wassermenge für den Germteig und genaue Pestoherstellung fehlen; die 250 °C sind als Vorheiztemperatur notiert, eine abweichende Backtemperatur steht nicht dabei.",
+    "image": "images/symbol-sabine-brennnesselpesto-brot.jpg",
+    "image_kind": "ki-symbolfoto",
+    "review_note": "Wassermenge für Germteig fehlt; Pestoherstellung nur aus Zutaten ableitbar. Fortsetzung auf dem nächsten Blatt.",
+    "trial_status": "Noch zuordnen"
+  },
+  {
+    "id": "sabine-karotten-walnuss-brot",
+    "title": "Karotten-Walnuss-Brot",
+    "collections": [
+      "Rezepte von Mama Sabine"
+    ],
+    "course": "Brot",
+    "categories": [
+      "Gemüse",
+      "Vegetarisch",
+      "Familienrezept"
+    ],
+    "group": "Frühstück, Jause & Snacks",
+    "description": "Vollkornbrot mit geraspelten Karotten und Walnüssen.",
+    "yield_": "1 Kastenform",
+    "cook_time": "ca. 40 Minuten",
+    "ingredients": [
+      "1 Kastenform",
+      "250 g Karotten",
+      "150 g Walnüsse",
+      "250 g Mehl (Type 550)",
+      "500 g Vollkornweizenmehl",
+      "20 g Salz",
+      "500 ml lauwarmes Wasser",
+      "Germ (Menge nicht angegeben)"
+    ],
+    "directions": [
+      "Karotten putzen und fein raspeln, Nüsse fein hacken.",
+      "500 ml lauwarmes Wasser in eine Schüssel geben, Germ darin auflösen.",
+      "Beide Mehlsorten, Karotten, zwei Drittel der Nüsse und Salz zugeben. Mit Knethaken mindestens 5 Minuten kneten.",
+      "Abdecken und an einem warmen Ort etwa 1 Stunde gehen lassen.",
+      "Kastenform ausfetten und bestäuben. Den gegangenen Teig in der Kastenform nochmals 45 Minuten gehen lassen.",
+      "Backofen auf 250 °C vorheizen. Teigoberfläche mit Wasser bepinseln und mit den restlichen Nüssen bestreuen.",
+      "Auf unterster Schiene bei 200 °C etwa 40 Minuten backen."
+    ],
+    "notes": "Handschriftliches Familienrezept von Mama Sabine. Diese Abschrift bewahrt die überlieferten Angaben und kennzeichnet fehlende Details.\n\nDie Germmenge fehlt im Original und ist vor dem Nachbacken zu klären.",
+    "image": "images/symbol-sabine-karotten-walnuss-brot.jpg",
+    "image_kind": "ki-symbolfoto",
+    "review_note": "Germ wird in der Zubereitung genannt, aber ohne Menge; Mehl Type 550 als 250 g gelesen.",
+    "trial_status": "Noch zuordnen"
   }
 ]
