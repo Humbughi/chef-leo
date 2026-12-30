@@ -702,45 +702,6 @@
     "trial_status": "Noch ausprobieren"
   },
   {
-    "title": "Große herzhafte Waffel-Stanitzel",
-    "collections": [
-      "Eigenkreation"
-    ],
-    "course": "Amuse Gueule",
-    "categories": [],
-    "yield_": "6 Stanitzel, etwa 15 cm lang",
-    "ingredients": [
-      "160 g Weizenmehl, glatt",
-      "40 g Speisestärke",
-      "2 Eier",
-      "180 ml Milch",
-      "70 g Butter, geschmolzen",
-      "30 g fein geriebener Parmesan",
-      "1/2 TL Salz",
-      "etwas schwarzer Pfeffer",
-      "Drei Füllungen mit je drei Hauptzutaten",
-      "Roastbeef – Kren – Gurke",
-      "Hendl – Marille – Brie",
-      "Räucherforelle – Apfel – Sauerrahm"
-    ],
-    "directions": [
-      "Eier und Milch verrühren. Mehl, Speisestärke, Salz und Pfeffer einrühren, anschließend Butter und Parmesan unterrühren. Den Teig 20 Minuten ruhen lassen. Er soll dickflüssig vom Löffel laufen; bei Bedarf esslöffelweise Milch ergänzen.",
-      "Ein flaches Hörnchen- oder Stanitzel-Eisen gut vorheizen. Pro Stanitzel etwa ein Sechstel des Teigs hineingeben und zu einer dünnen Waffel von ungefähr 20 cm Durchmesser ausbacken. Sie soll gleichmäßig goldbraun und am Rand leicht gebräunt sein.",
-      "Die Waffel sofort herausnehmen und noch heiß um einen Kegel aus Alufolie oder eine Hörnchenform rollen. Die überlappende Kante einige Sekunden festhalten. Vorsicht, die Waffel ist sehr heiß.",
-      "Auf der Form auskühlen lassen, dann vorsichtig abziehen. Mit den übrigen Waffeln genauso verfahren.",
-      "Erst unmittelbar vor dem Servieren füllen, damit die Stanitzel knusprig bleiben.",
-      "Dünn geschnittenes Roastbeef mit Kren-Frischkäse und gut abgetrockneten Gurkenstiften einfüllen.",
-      "Gebratenes Hendlfleisch mit wenig Marillenchutney und kleinen Briestücken einfüllen.",
-      "Räucherforelle mit feinen, gut abgetrockneten Apfelstiften und einem Klecks Sauerrahm einfüllen."
-    ],
-    "notes": "",
-    "image": "images/symbol-grosse-herzhafte-waffel-stanitzel.jpg",
-    "id": "grosse-herzhafte-waffel-stanitzel",
-    "group": "Vorspeisen & Häppchen",
-    "image_kind": "ki-symbolfoto",
-    "trial_status": "Noch ausprobieren"
-  },
-  {
     "title": "Gurkensauce",
     "collections": [
       "Meine Rezepte"
@@ -1346,57 +1307,6 @@
     "group": "Salate & Beilagen",
     "image_kind": "ki-symbolfoto",
     "trial_status": "Ausprobiert"
-  },
-  {
-    "title": "Pikante Brot-Stanitzel mit drei Füllungen",
-    "collections": [
-      "Eigenkreation"
-    ],
-    "course": "Amuse Gueule",
-    "categories": [],
-    "yield_": "6 große Stanitzel",
-    "ingredients": [
-      "Stanitzel",
-      "350 g Weizenmehl, glatt",
-      "200 ml lauwarmes Wasser",
-      "7 g Trockengerm oder 20 g frische Germ",
-      "25 g Olivenöl",
-      "7 g Salz",
-      "1 TL Zucker",
-      "etwas Öl für die Formen",
-      "Füllung 1 – Roastbeef, Kren und Gurke",
-      "Für 2 Stanitzel:",
-      "180 g dünn geschnittenes Roastbeef",
-      "100 g Frischkäse mit Kren",
-      "100 g Gurke",
-      "Füllung 2 – Hendl, Marille und Brie",
-      "Für 2 Stanitzel:",
-      "200 g gebratenes Hendlfleisch, kalt",
-      "80 g Brie",
-      "3 EL Marillenchutney",
-      "Füllung 3 – Räucherforelle, Apfel und Sauerrahm",
-      "Für 2 Stanitzel:",
-      "180 g Räucherforellenfilet",
-      "1 kleiner säuerlicher Apfel",
-      "100 g Sauerrahm"
-    ],
-    "directions": [
-      "Mehl, Wasser, Germ, Olivenöl, Salz und Zucker zu einem glatten Teig verkneten. Zugedeckt etwa 1 Stunde gehen lassen.",
-      "Sechs stabile Kegel aus mehrfach gefalteter Alufolie formen: etwa 16 cm lang und oben 8–9 cm breit. Die Oberfläche dünn einölen.",
-      "Den Teig in sechs Stücke teilen. Jedes Stück zu einem etwa 45 cm langen Strang rollen und von der Spitze nach oben um einen Kegel wickeln. Die Windungen leicht überlappen lassen und sanft zusammendrücken.",
-      "Die Kegel mit der Öffnung nach unten auf ein Blech stellen. Bei 200 °C Ober-/Unterhitze etwa 16–20 Minuten goldbraun backen.",
-      "Kurz abkühlen lassen, die Folienformen vorsichtig herausdrehen. Falls die Innenseite noch weich ist, die leeren Stanitzel weitere 3–5 Minuten backen. Vollständig auskühlen lassen.",
-      "Frischkäse in die Stanitzel streichen. Roastbeef locker hineingeben und mit gut abgetrockneten Gurkenstiften abschließen. Nach Geschmack mit Salz und Pfeffer würzen.",
-      "Die Stanitzel dünn mit Marillenchutney ausstreichen. Hendlfleisch und Brie in mundgerechten Stücken einfüllen. Diese Variante schmeckt auch leicht warm; dafür die gefüllten Stanitzel nur kurz im Ofen erwärmen.",
-      "Sauerrahm mit etwas Salz und Pfeffer verrühren. Apfel in feine Stifte schneiden und trocken tupfen. Forelle grob zerteilen und mit Apfel und Sauerrahm locker in die Stanitzel füllen.",
-      "Die Stanitzel können am Vortag gebacken werden. Vor dem Füllen kurz bei 160 °C aufknuspern und wieder abkühlen lassen. Feuchte Zutaten gut abtropfen lassen und erst unmittelbar vor dem Servieren einfüllen."
-    ],
-    "notes": "",
-    "image": "images/symbol-pikante-brot-stanitzel-mit-drei-fuellungen.jpg",
-    "id": "pikante-brot-stanitzel-mit-drei-fuellungen",
-    "group": "Vorspeisen & Häppchen",
-    "image_kind": "ki-symbolfoto",
-    "trial_status": "Noch ausprobieren"
   },
   {
     "title": "Prilliantes Frozen Joghurt",
