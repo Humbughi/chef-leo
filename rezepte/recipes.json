@@ -2539,5 +2539,104 @@
     "image_kind": "ki-symbolfoto",
     "review_note": "Germ wird in der Zubereitung genannt, aber ohne Menge; Mehl Type 550 als 250 g gelesen.",
     "trial_status": "Noch zuordnen"
+  },
+  {
+    "id": "rk-090f5178-210c-489d-a6dc-7764cf54ead0",
+    "title": "Bouillabaisse – à la Chef Leo",
+    "collections": [
+      "Meine Rezepte"
+    ],
+    "course": "Hauptspeise, Suppe",
+    "group": "Suppen",
+    "categories": [
+      "Fisch",
+      "Suppe",
+      "Eintopf"
+    ],
+    "yield_": "4 Portionen",
+    "description": "Kräftige provenzalische Fischsuppe mit Fenchel, Safran und vier Fischsorten. Dazu Kartoffeln, Rouille und geröstetes Knoblauchbaguette.",
+    "prep_time": "ca. 30–45 Min. (Richtwert)",
+    "cook_time": "ca. 45–60 Min. (Richtwert)",
+    "ingredients": [
+      "1 ganze Dorade, ausgenommen",
+      "1 ganzer Wolfsbarsch, ausgenommen",
+      "350 g Kabeljaufilet",
+      "400 g Rotbarschfilet",
+      "6–7 Paradeiser",
+      "3 Karotten",
+      "1 Stange Lauch",
+      "1 Fenchelknolle",
+      "300 g Erdäpfel",
+      "2 EL Paradeismark",
+      "3 große Schalotten",
+      "2 kleine Knoblauchzehen",
+      "Rosmarin und Thymian",
+      "1–2 Gewürznelken",
+      "1 Lorbeerblatt",
+      "Safran nach Geschmack (mit einer guten Prise beginnen)",
+      "½ TL Piment d’Espelette",
+      "100 ml trockener Weißwein",
+      "Olivenöl",
+      "Salz",
+      "Wasser nach Bedarf für den Fond",
+      "Baguette und Kartoffel-Rouille zum Servieren"
+    ],
+    "directions": [
+      "Dorade und Wolfsbarsch filetieren oder vom Fischhändler filetieren lassen. Köpfe ohne Kiemen und Karkassen für den Fond aufheben; Filets entgräten und bis zur Verwendung im Kühlschrank aufbewahren.",
+      "Schalotten, Knoblauch, Karotten, Lauch, Fenchel und Paradeiser klein schneiden. In Olivenöl anschwitzen, Paradeismark kurz mitrösten und mit Weißwein ablöschen.",
+      "Karkassen, Köpfe, Lorbeer, Gewürznelken, Rosmarin und Thymian dazugeben. Mit Wasser knapp bedecken und etwa 25–30 Minuten sanft simmern lassen. Durch ein feines Sieb abseihen; Köpfe, Gräten und harte Gewürze entsorgen.",
+      "Für einen kräftigeren, sämigen Fond einen Teil des vollständig grätenfreien, weich gekochten Gemüses im Fond pürieren. Erdäpfel in mundgerechten Stücken im Fond weich kochen.",
+      "Mit Safran, Piment d’Espelette und Salz abschmecken. Fischfilets in größere Stücke schneiden und im heißen, nicht sprudelnd kochenden Fond abhängig von der Dicke wenige Minuten vollständig gar ziehen lassen.",
+      "Fisch und Erdäpfel auf einem eigenen Teller anrichten, Suppe separat in Schalen servieren. Geröstetes, mit Knoblauch eingeriebenes Baguette und die Kartoffel-Rouille dazu reichen."
+    ],
+    "notes": "Angelehnt an Aurélie Bastians Bouillabaisse für den mitteleuropäischen Einkauf. Besprochene Anpassungen: Fischfond aus Karkassen statt langer Garzeit der ganzen Fische, Filets zum Schluss sanft garen, keine grünen Bohnen und weniger Nelken. Zeitangaben und Safranmenge sind praktische Richtwerte. Die Erprobung wurde vom Koch bestätigt. Rouille: siehe separates Rezept „Kartoffel-Rouille mit Fischfond“.",
+    "source_url": "https://www.franzoesischkochen.de/wie-man-eine-bouillabaisse-von-marseille-in-deutschland-zaubern-kann/",
+    "image": "images/symbol-bouillabaisse-chef-leo.jpg",
+    "image_kind": "ki-symbolfoto",
+    "review_note": "",
+    "trial_status": "Ausprobiert"
+  },
+  {
+    "id": "rk-e748ac4b-389c-4ac0-8e46-8e9ac84776cf",
+    "title": "Kartoffel-Rouille mit Fischfond",
+    "collections": [
+      "Meine Rezepte"
+    ],
+    "course": "Sauce, Beilage",
+    "group": "Saucen, Dips & Aufstriche",
+    "categories": [
+      "Soße",
+      "Fisch",
+      "Knoblauch",
+      "Kartoffel"
+    ],
+    "yield_": "ca. 4 Portionen als Beilage",
+    "description": "Rustikale, würzige Rouille aus Marseille mit Erdäpfel, Knoblauch, Safran und Fischfond. Ideal zu Bouillabaisse und geröstetem Baguette.",
+    "prep_time": "ca. 15 Min. (mit gekochtem Erdäpfel)",
+    "ingredients": [
+      "1 kleiner gekochter Erdäpfel, abgekühlt",
+      "1 Eidotter, vorzugsweise pasteurisiert",
+      "125 ml Rapsöl oder Sonnenblumenöl",
+      "3 Knoblauchzehen (nach Geschmack mehr)",
+      "1–2 EL Fischsuppe oder 1 EL Fischfond, abgekühlt",
+      "1 Prise Safran",
+      "Piment d’Espelette nach Geschmack",
+      "Fleur de sel oder Salz",
+      "Pfeffer",
+      "Optional: etwas Paradeismark"
+    ],
+    "directions": [
+      "Den gekochten Erdäpfel schälen und mit zerdrücktem Knoblauch und abgekühltem Fischfond möglichst fein zerdrücken.",
+      "Mit Safran, Piment d’Espelette, Salz und Pfeffer würzen; Eidotter unter die Paste rühren.",
+      "Das Öl anfangs tropfenweise, später in dünnem Strahl mit dem Schneebesen einarbeiten, bis die Mischung cremig und gebunden ist.",
+      "Nach Wunsch etwas Paradeismark für Farbe und Geschmack untermengen. Abschmecken und bis zum Servieren kühl stellen.",
+      "Auf geröstetes Knoblauchbaguette streichen und zum Fisch sowie zur Bouillabaisse reichen."
+    ],
+    "notes": "Variante nach Aurélie Bastian mit Erdäpfel und Fischfond, nicht die reine Safran-Mayonnaise. Bei nicht erhitztem Eidotter pasteurisierten Dotter bevorzugen; kühl aufbewahren, frisch servieren und Reste nicht lange lagern. Vorsichtig mit Safran dosieren.",
+    "source_url": "https://www.franzoesischkochen.de/rouille/",
+    "image": "images/symbol-kartoffel-rouille-fischfond.jpg",
+    "image_kind": "ki-symbolfoto",
+    "review_note": "",
+    "trial_status": "Ausprobiert"
   }
 ]
